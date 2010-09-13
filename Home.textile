@@ -1,1 +1,5 @@
-Welcome to the nanoc wiki!
+h1. Hi.
+
+Welcome to the nanoc wiki! You're encouraged to contribute—simply start writing!
+
+*{color:red}WARNING: This wiki is in an experimental state. The "old nanoc wiki":http://projects.stoneship.org/trac/nanoc may be replaced by this GitHub wiki at some point. Not much of the original wiki is available on the GitHub wiki yet.*
