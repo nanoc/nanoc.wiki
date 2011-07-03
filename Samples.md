@@ -1,0 +1,31 @@
+H3RALD
+------
+
+The [source](http://github.com/h3rald/h3rald) for the [H3RALD](http://www.h3rald.com/) web site is available from Github. This site is created by Fabio Cevasco. For details on how to compile the site, check out its Github page.
+
+LeafStorm
+---------
+
+[leafstorm.us](http://www.leafstorm.us/) is just a small personal Web site I put together in nanoc. You can browse the code on Bitbucket at http://www.bitbucket.org/leafstorm/leafstorm.us/. It doesn't really use any of nanoc's advanced features, especially since I blog using a Zine instance on a subdomain, but I suppose it could be a good example of how to use nanoc for simple sites.
+
+Myst Online
+-----------
+
+The [source](http://projects.stoneship.org/hg/shared/sites-moul/) for the [Myst Online web site](http://mystonline.com/) is available from the Mercurial repository.
+
+**Be sure to use the 3.0.x branch!**
+
+nanoc
+-----
+
+The [source](http://nanoc.stoneship.org/hg/sites-nanoc/) for the entire [nanoc web site](http://nanoc.stoneship.org/) is available from the Mercurial repository.
+
+Stoneship
+---------
+
+The [source](http://nanoc.stoneship.org/hg/sites-stoneship/) for [Stoneship](http://stoneship.org/), my personal web site, is available from the Mercurial repository.
+
+Schof.org
+---------
+
+[Site](http://schof.org) and [Mercurial Repository](http://bitbucket.org/schof/schof.org/src/)
