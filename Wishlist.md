@@ -1,0 +1,113 @@
+
+This page is meant to collect ideas for future versions of nanoc. Depending on whether it can be incorporated into the next minor or next major version, these will be moved to [wiki:Development/4.0] or [wiki:Development/3.1]. Feel free to add your own ideas to this page.
+
+Easy way to render one item inside another
+------------------------------------------
+
+That is, items as partials. The following seems unwieldy (although of course it can be wrapped in a helper)
+
+	#!ruby
+	someitem.reps.find { |rep| rep.name == :default }.content_at_snapshot(:last)
+
+Maybe have Item should have `#to_s`: `def to_s(rep = :default)`. User still need a suitable compile rule to ensure no layout is applied, and need to set `is_hidden` property.
+
+Finding a child by name is also awkward:
+
+	#!ruby
+	child = @item.children.find { |c| c.identifier == @item.identifier + name + '/' }
+
+Perhaps want Item#child method. If we have identifiers as paths, then we might also want to find sibling, e.g. /foo/about.html -> /foo/bar.css
+
+This will be partially resolved in nanoc 3.1. Getting the content of an item rep will be easier. Compare the old and the new ways:
+
+	# old
+	someitem.reps.find { |rep| rep.name == :default }.content_at_snapshot(:pre)
+	someitem.reps.find { |rep| rep.name == :default }.content_at_snapshot(:last)
+	someitem.reps.find { |rep| rep.name == :moo }.content_at_snapshot(:pre)
+
+	# new
+	someitem.compiled_content
+	someitem.compiled_content(:snapshot => :last)
+	someitem.compiled_content(:rep => :moo)
+
+Finding a child by name could indeed be a bit cleaner. Perhaps a `Nanoc3::Identifier` class could be useful here. Such a class would make the code look more natural, e.g.:
+
+	#!ruby
+	child = @item.children.find { |c| c.identifier.components[-1] == name }
+
+~ _Denis Defreyne_
+
+create_code_snippet DataSource method
+---------------------------------------
+
+This method could be implemented by DataSources, and it would create a new code snippet. The signature would be `create_code_snippet(content, filename)` - for example,
+
+	#!ruby
+	data_source.create_code_snippet(
+	  "\# All files in the lib/ directory will automatically " +
+	  "\# be loaded by nanoc when compiling the site.",
+	  'default.rb'
+	)
+
+~ _LeafStorm_
+
+In 3.0.x, all data sources (at least the built-in ones) load code from `.rb` files in the `lib/` directory. In nanoc 3.1.x, code snippets will no longer be managed by the data source, but will be loaded directly from `lib/` by the `Nanoc3::Site` class. It is therefore probably easier to manually create code snippets:
+
+	File.open('lib/default.rb', 'w') do |io|
+	  io.write '# All files in the lib/ directory will automatically'
+	  io.write '# be loaded by nanoc when compiling the site.'
+	end
+
+~ _Denis Defreyne_
+
+Item Templates
+--------------
+
+I looked at the old nanoc2 source, and thought of a better way to handle templates. Two main things I didn't like about the old method were:
+
+* There was no way to generate the item attributes dynamically.
+* It used yet another data type in addition to pages, assets, layouts, and code snippets.
+
+So, the idea I came up with was having the templates in code snippets. This solves both of the problems, and it lets you define multiple templates in each code snippet. A `define_template` method would be available in the code snippet namespace, and would work like this:
+
+	define_template :template_name do |path|
+	  return [ { :meta => :attributes }, content ]
+	end
+
+When `nanoc3 create_item --template=template_name /item/path/` was run, the block would be called with the item's path as its first argument. It wouldn't be allowed to change the item's path, though. In addition, if any extra arguments were passed (like `nanoc3 ci -t template_name /item/path/ foo bar baz`), they would also be passed to the block (in this case, the block's arguments would be `[ '/item/path/', 'foo', 'bar', 'baz' ]`). The block should return an array, the first item of which is the item's metadata and the second item is the actual content. nanoc3 will then go ahead and create the item. On the other hand, if a `Nanoc3::TemplateError` is raised (as in, `raise Nanoc3::TemplateError.new("Must specify an argument for the title")`), its message will be displayed to the user and the item will not be created.
+
+A blog site could use this template:
+
+	define_template :article do |path, title|
+	  raise Nanoc3::TemplateError.new("Please specify a post title after the item path") if title.nil?
+	  return [ {
+	    :kind => 'article',
+	    :created_at => DateTime.now,
+	    :title => title
+	  }, "A new post." ]
+	end
+
+~ _LeafStorm_
+
+It is somewhat easy to do this with Rake, although not terribly so. Passing commandline arguments (such as the page title) is possible using environment variables. Something like …
+
+	rake create_item title="Hello World" path="/blog/2010/hello-world/"
+
+… is possible using a rake task like this:
+
+	task :create_item do
+	  site = Nanoc3::Site.new('.')
+	  site.load_data
+
+	  site.data_sources[0].create_item(
+	    "default content goes here",
+	    { :title => ENV['title'] },
+	    ENV['path']
+	  )
+	end
+
+This can be improved a bit: for example, templates could then be defined using a `define_template` method that generates tasks like the one above.
+
+Something like [http://yehudakatz.com/2008/05/12/by-thors-hammer/ Thor] may also be quite useful here, or perhaps even nanoc3’s built-in command line interface (with commands that inherit from `Cri::Command`. In fact, I believe that nanoc shouldn’t necessarily need to provide support for templates, but it should provide an API and a CLI that allow such features to be added.
+
+~ _Denis Defreyne_
