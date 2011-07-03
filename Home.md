@@ -1,6 +1,6 @@
 Welcome to the nanoc wiki! You're encouraged to contribute—simply start writing! Feel free to add anything you want to this wiki, as long as it is relevant to nanoc.
 
-**WARNING:** This wiki is in an experimental state. The old nanoc wiki will be replaced by this GitHub wiki soon. Not much of the original wiki is available on the GitHub wiki yet.
+**WHERE ARE THE OLD PAGES?** This wiki was recently migrated from Trac to GitHub, and some stuff was left behind. Outdated or no longer relevant content was not moved to GitHub. The [old wiki](http://nanoc.stoneship.org/wiki-old/) has been archived as a read-only site in case you still need it.
 
 * [[Showcase]] - a list of sites built with nanoc
 * [[Samples]] - open-source nanoc sites that can act as a source of inspiration
