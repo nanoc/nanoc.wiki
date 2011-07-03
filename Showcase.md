@@ -1,0 +1,25 @@
+This is a list of web sites powered by nanoc.
+
+* [asbradbury](http://asbradbury.org)
+* [BackgrounDRb](http://backgroundrb.rubyforge.org/)
+* [Chinch 'N Bits Webcomic](http://chinchnbits.com/)
+* [code.gotgastro.com](http://code.gotgastro.com)
+* [Dataserve](http://www.dataserve.com.au/)
+* [De tablero](http://detablero.com/)
+* [D'ni Restoration Archive](http://drcarch.thecitadel.nl/)
+* [Myst Online](http://mystonline.com/)
+* [nanoc](http://nanoc.stoneship.org/) (obviously)
+* [PointlessOne](http://pointlessone.org/)
+* [RoRCraft](http://www.rorcraft.com/)
+* [Stoneship](http://stoneship.org/)
+* [The Shaker](http://the-shaker.com/)
+* [tomtaylor.co.uk](http://tomtaylor.co.uk/)
+* [Tor Damian . com](http://tordamian.com/)
+* [UTOPIA](http://www.utopia-projectos.com/)
+* [David Goodlad](http://d.goodlad.net/) (source available [on Github](https://github.com/dgoodlad/d.goodlad.net))
+* [Hypsometry](http://hypsometry.com/) and [the Hypsometry Blog](http://blog.hypsometry.com/)
+* [Hypsography](http://hypsography.com/)
+* [Wesley Moore](http://www.wezm.net/)
+* [Georg Ledermann](http://www.georg-ledermann.de/) (source available [on GitHub](https://github.com/ledermann/georg-ledermann.de))
+
+Feel free to add your own site to the list!
