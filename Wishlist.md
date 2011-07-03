@@ -1,4 +1,3 @@
-
 This page is meant to collect ideas for future versions of nanoc. Depending on whether it can be incorporated into the next minor or next major version, these will be moved to [wiki:Development/4.0] or [wiki:Development/3.1]. Feel free to add your own ideas to this page.
 
 Easy way to render one item inside another
@@ -111,3 +110,55 @@ This can be improved a bit: for example, templates could then be defined using a
 Something like [http://yehudakatz.com/2008/05/12/by-thors-hammer/ Thor] may also be quite useful here, or perhaps even nanoc3’s built-in command line interface (with commands that inherit from `Cri::Command`. In fact, I believe that nanoc shouldn’t necessarily need to provide support for templates, but it should provide an API and a CLI that allow such features to be added.
 
 ~ _Denis Defreyne_
+
+Convenience helpers for default route idioms
+--------------------------------------------
+
+Often, routes just set the extension based on the kind of item :
+
+	route '/stylesheets/*/' do
+	  item.identifier.chop + '.css'
+	end
+
+I suppose there are a few other cases like that, but here a quick extension: 'css' rather than chopping and appending to the identifier explicitly would be quite nice.
+
+~ _cDlm_
+
+The routing rules could indeed use some cleanup. Do you mean something along the lines of
+
+	route '/stylesheets/*/' do
+	  extension 'css'
+	  in_directory false
+	end
+
+	route '*' do
+	  extension 'html'
+	  in_directory true
+	end
+
+The former would cause the file extension to be “css” and it would also prevent a directory from being generated (so no /style/index.css but just /style.css). The latter would set the extension to “html” and the compiled files would be put in a separate directory (so /about/index.html instead of /about.html). What do you think?
+
+~ _Denis Defreyne_
+
+By the way, you can also use item[:extension] to get the extension of the original item. The following rule would be more general:
+
+	route '/stylesheets/*/' do
+	  item.identifier.chop + item[:extension]
+	end
+
+~ _Denis Defreyne_
+
+Yes indeed. In fact I have this in default.rb:
+
+	# Route by setting the extension
+	def extension(ext=nil)
+	  e = ext || item[:extension] || ''
+	  e = ".#{e}" unless e.empty?
+	  id = item.identifier.chop
+	  id = "/index" if id.empty?
+	  id + e
+	end
+
+My point is rather to provide a convenient method to do that out of the box and make routing rules more abstract and readable.
+
+~ _cDlm_
