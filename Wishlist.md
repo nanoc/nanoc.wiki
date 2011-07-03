@@ -1,4 +1,4 @@
-This page is meant to collect ideas for future versions of nanoc. Depending on whether it can be incorporated into the next minor or next major version, these will be moved to [wiki:Development/4.0] or [wiki:Development/3.1]. Feel free to add your own ideas to this page.
+This page is meant to collect ideas for future versions of nanoc. Depending on whether it can be incorporated into the next minor or next major version, these will be moved to [[4.0 Development]] or [[3.3 Development]]. Feel free to add your own ideas to this page.
 
 Easy way to render one item inside another
 ------------------------------------------
@@ -107,7 +107,7 @@ It is somewhat easy to do this with Rake, although not terribly so. Passing comm
 
 This can be improved a bit: for example, templates could then be defined using a `define_template` method that generates tasks like the one above.
 
-Something like [http://yehudakatz.com/2008/05/12/by-thors-hammer/ Thor] may also be quite useful here, or perhaps even nanoc3’s built-in command line interface (with commands that inherit from `Cri::Command`. In fact, I believe that nanoc shouldn’t necessarily need to provide support for templates, but it should provide an API and a CLI that allow such features to be added.
+Something like [Thor](http://yehudakatz.com/2008/05/12/by-thors-hammer/) may also be quite useful here, or perhaps even nanoc3’s built-in command line interface (with commands that inherit from `Cri::Command`. In fact, I believe that nanoc shouldn’t necessarily need to provide support for templates, but it should provide an API and a CLI that allow such features to be added.
 
 ~ _Denis Defreyne_
 
