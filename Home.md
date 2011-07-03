@@ -10,3 +10,4 @@ Welcome to the nanoc wiki! You're encouraged to contribute—simply start writin
   * [[3.2 Architectural Changes]]
   * [[3.2 Compilation Process]]
 * [[Showcase]] - a list of sites built with nanoc
+* [[Samples]] - open-source nanoc sites that can act as a source of inspiration
