@@ -14,6 +14,7 @@ Development-related pages
   * [[3.2 Improved Performance]]
   * [[3.2 Architectural Changes]]
   * [[3.2 Compilation Process]]
+* [[3.3 Development]] - brainstorming for the 3.3 release
 * [[4.0 Development]] - brainstorming for the distant-future 4.0 release
   * [[4.0 Modularising nanoc]]
 * [[Wishlist]] - a collection of ideas that you would like to see in nanoc at some point
