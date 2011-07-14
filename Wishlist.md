@@ -162,3 +162,10 @@ Yes indeed. In fact I have this in default.rb:
 My point is rather to provide a convenient method to do that out of the box and make routing rules more abstract and readable.
 
 ~ _cDlm_
+
+Multideployers
+--------------
+
+The deployers are useful, but sometimes one part of the site is deployed to one location (e.g. the site itself) while another part is deployed elsewhere (e.g. assets). Ideally, nanoc’s deployers should be able to cope with that.
+
+~ _ddfreyne_
