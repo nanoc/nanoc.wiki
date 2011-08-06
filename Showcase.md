@@ -22,5 +22,6 @@ This is a list of web sites powered by nanoc.
 * [Wesley Moore](http://www.wezm.net/)
 * [Georg Ledermann](http://www.georg-ledermann.de/) (source available [on GitHub](https://github.com/ledermann/georg-ledermann.de))
 * [Bioconductor (parts of it)](http://bioconductor.org)
+* [Sean Davis] (http://watson.nci.nih.gov/~sdavis/)
 
 Feel free to add your own site to the list!
