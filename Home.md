@@ -23,4 +23,4 @@ See Also
 --------
 
 * [nanoc + Compass integration](https://github.com/chriseppstein/compass/wiki/nanoc-integration)
-* [nanoc starter](https://github.com/msutherl/nanoc_starter)
+* [nanoc Starter Project](https://github.com/msutherl/nanoc_starter)
