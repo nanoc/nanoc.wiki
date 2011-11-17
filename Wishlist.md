@@ -212,3 +212,18 @@ feel like it might better express what's happening: you're filtering,
 laying out, and writing documents from a given source.
 
 ~ _callahad_
+
+Rule passing
+------------
+
+It would be nice to have a method in the compile/route rule DSL, nominally #pass, which aborts processing the current rule body and resumes matching at the next rule. An example of using this is routing binary items:
+
+    route '*' do
+      pass unless item.binary?
+      item.identifier.chop
+    end
+
+    route '/...' do
+    end
+
+~ _coderanger_
