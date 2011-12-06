@@ -25,5 +25,7 @@ This is a list of web sites powered by nanoc.
 * [Sean Davis] (http://watson.nci.nih.gov/~sdavis/)
 * [Zaiste!](http://www.zaiste.net/)
 * [David Anguita](http://davidanguita.name/)
+* [i heart stella](http://iheartstella.com/)
+* [justin hileman dot info](http://justinhileman.info/)
 
 Feel free to add your own site to the list!
