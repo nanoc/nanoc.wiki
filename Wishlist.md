@@ -228,6 +228,10 @@ It would be nice to have a method in the compile/route rule DSL, nominally #pass
 
 ~ _coderanger_
 
+I know Sinatra has such a feature for their rules (also called `#pass`) but I have never found a good use case for it in Sinatra nor nanoc. Can you provide an example where this would be useful?
+
+~ _ddfreyne_
+
 Amend site configuration via command line
 ----------------------------------------
 
@@ -239,3 +243,11 @@ One use case for this would be compiling a site for different targets like devel
     nanoc compile --config="target: production"
 
 ~ _raphinesse_
+
+Having separate environments would indeed be useful. I don't think that passing commandline configuration options is useful in general; I'd stick to environments.
+
+Supporting multiple environments would require separate `tmp/` directories for each environment, because the `tmp/` directory contains caches that may no longer be valid.
+
+Environments could also be useful for the `deploy` command: when deploying with target `production`, it could recompile the site for production and then upload, so that you don’t accidentally upload a staging version (with different URLs to the assets server for example).
+
+~ _ddfreyne_
