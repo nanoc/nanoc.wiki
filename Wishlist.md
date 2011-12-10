@@ -227,3 +227,15 @@ It would be nice to have a method in the compile/route rule DSL, nominally #pass
     end
 
 ~ _coderanger_
+
+Amend site configuration via command line
+----------------------------------------
+
+It would be quite useful to be able to amend the site's configuration (`@config`) with a command line option. It should be global like `--debug` or `--warn` thus affecting every nanoc command. The option's value should probably use YAML too.
+
+One use case for this would be compiling a site for different targets like development and production. JS and CSS minification (maybe even image optimization) would only be run when `@config[:target] == 'production'`. So instead of having to edit `config.yaml` every time you change targets you could just run your nanoc command with the appropriate option:
+
+    # Compile the site using a production setup
+    nanoc compile --config="target: production"
+
+~ _raphinesse_
