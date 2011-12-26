@@ -28,5 +28,6 @@ This is a list of web sites powered by nanoc.
 * [i heart stella](http://iheartstella.com/)
 * [justin hileman dot info](http://justinhileman.info/)
 * [Ejinjue](http://ejinjue.org/)
+* [Exodia](http://exodia.in/)
 
 Feel free to add your own site to the list!
