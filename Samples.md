@@ -29,3 +29,7 @@ Schof.org
 ---------
 
 [Site](http://schof.org) and [Mercurial Repository](http://bitbucket.org/schof/schof.org/src/)
+
+blog.sigurdhsson.org
+---------
+[Site](http://blog.sigurdhsson.org/) and [Mercurial repository](http://bitbucket.org/urdh/Sigurdhsson-blog)
