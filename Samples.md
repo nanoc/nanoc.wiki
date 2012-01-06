@@ -32,4 +32,4 @@ Schof.org
 
 blog.sigurdhsson.org
 ---------
-[Site](http://blog.sigurdhsson.org/) and [Mercurial repository](http://bitbucket.org/urdh/Sigurdhsson-blog)
+[Site](http://blog.sigurdhsson.org/) and [Mercurial repository](http://bitbucket.org/urdh/sigurdhsson-blog)
