@@ -29,6 +29,6 @@ This is a list of web sites powered by nanoc.
 * [justin hileman dot info](http://justinhileman.info/)
 * [Ejinjue](http://ejinjue.org/)
 * [Exodia](http://exodia.in/)
-* [blog.sigurdhsson.org](http://blog.sigurdhsson.org) (source available [on Bitbucket](http://bitbucket.org/urdh/Sigurdhsson-blog))
+* [blog.sigurdhsson.org](http://blog.sigurdhsson.org) (source available [on Bitbucket](http://bitbucket.org/urdh/sigurdhsson-blog))
 
 Feel free to add your own site to the list!
