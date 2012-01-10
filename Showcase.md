@@ -24,7 +24,7 @@ This is a list of web sites powered by nanoc.
 * [Bioconductor (parts of it)](http://bioconductor.org)
 * [Sean Davis] (http://watson.nci.nih.gov/~sdavis/)
 * [Zaiste!](http://www.zaiste.net/)
-* [David Anguita](http://davidanguita.name/)
+* [David Anguita](http://davidanguita.name/) (source available [on Github](https://github.com/danguita/davidanguita.name))
 * [i heart stella](http://iheartstella.com/)
 * [justin hileman dot info](http://justinhileman.info/)
 * [Ejinjue](http://ejinjue.org/)
