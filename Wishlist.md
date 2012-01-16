@@ -5,34 +5,39 @@ Easy way to render one item inside another
 
 That is, items as partials. The following seems unwieldy (although of course it can be wrapped in a helper)
 
-	#!ruby
-	someitem.reps.find { |rep| rep.name == :default }.content_at_snapshot(:last)
+```ruby
+someitem.reps.find { |rep| rep.name == :default }.content_at_snapshot(:last)
+```
 
 Maybe have Item should have `#to_s`: `def to_s(rep = :default)`. User still need a suitable compile rule to ensure no layout is applied, and need to set `is_hidden` property.
 
 Finding a child by name is also awkward:
 
-	#!ruby
-	child = @item.children.find { |c| c.identifier == @item.identifier + name + '/' }
+```ruby
+child = @item.children.find { |c| c.identifier == @item.identifier + name + '/' }
+```
 
 Perhaps want Item#child method. If we have identifiers as paths, then we might also want to find sibling, e.g. /foo/about.html -> /foo/bar.css
 
 This will be partially resolved in nanoc 3.1. Getting the content of an item rep will be easier. Compare the old and the new ways:
 
-	# old
-	someitem.reps.find { |rep| rep.name == :default }.content_at_snapshot(:pre)
-	someitem.reps.find { |rep| rep.name == :default }.content_at_snapshot(:last)
-	someitem.reps.find { |rep| rep.name == :moo }.content_at_snapshot(:pre)
+```ruby
+# old
+someitem.reps.find { |rep| rep.name == :default }.content_at_snapshot(:pre)
+someitem.reps.find { |rep| rep.name == :default }.content_at_snapshot(:last)
+someitem.reps.find { |rep| rep.name == :moo }.content_at_snapshot(:pre)
 
-	# new
-	someitem.compiled_content
-	someitem.compiled_content(:snapshot => :last)
-	someitem.compiled_content(:rep => :moo)
+# new
+someitem.compiled_content
+someitem.compiled_content(:snapshot => :last)
+someitem.compiled_content(:rep => :moo)
+```
 
 Finding a child by name could indeed be a bit cleaner. Perhaps a `Nanoc3::Identifier` class could be useful here. Such a class would make the code look more natural, e.g.:
 
-	#!ruby
-	child = @item.children.find { |c| c.identifier.components[-1] == name }
+```ruby
+child = @item.children.find { |c| c.identifier.components[-1] == name }
+```
 
 ~ _Denis Defreyne_
 
@@ -41,21 +46,24 @@ create_code_snippet DataSource method
 
 This method could be implemented by DataSources, and it would create a new code snippet. The signature would be `create_code_snippet(content, filename)` - for example,
 
-	#!ruby
-	data_source.create_code_snippet(
-	  "\# All files in the lib/ directory will automatically " +
-	  "\# be loaded by nanoc when compiling the site.",
-	  'default.rb'
-	)
+```ruby
+data_source.create_code_snippet(
+  "\# All files in the lib/ directory will automatically " +
+  "\# be loaded by nanoc when compiling the site.",
+  'default.rb'
+)
+```
 
 ~ _LeafStorm_
 
 In 3.0.x, all data sources (at least the built-in ones) load code from `.rb` files in the `lib/` directory. In nanoc 3.1.x, code snippets will no longer be managed by the data source, but will be loaded directly from `lib/` by the `Nanoc3::Site` class. It is therefore probably easier to manually create code snippets:
 
-	File.open('lib/default.rb', 'w') do |io|
-	  io.write '# All files in the lib/ directory will automatically'
-	  io.write '# be loaded by nanoc when compiling the site.'
-	end
+```ruby
+File.open('lib/default.rb', 'w') do |io|
+  io.write '# All files in the lib/ directory will automatically'
+  io.write '# be loaded by nanoc when compiling the site.'
+end
+```
 
 ~ _Denis Defreyne_
 
@@ -69,22 +77,26 @@ I looked at the old nanoc2 source, and thought of a better way to handle templat
 
 So, the idea I came up with was having the templates in code snippets. This solves both of the problems, and it lets you define multiple templates in each code snippet. A `define_template` method would be available in the code snippet namespace, and would work like this:
 
-	define_template :template_name do |path|
-	  return [ { :meta => :attributes }, content ]
-	end
+```ruby
+define_template :template_name do |path|
+  return [ { :meta => :attributes }, content ]
+end
+```
 
 When `nanoc3 create_item --template=template_name /item/path/` was run, the block would be called with the item's path as its first argument. It wouldn't be allowed to change the item's path, though. In addition, if any extra arguments were passed (like `nanoc3 ci -t template_name /item/path/ foo bar baz`), they would also be passed to the block (in this case, the block's arguments would be `[ '/item/path/', 'foo', 'bar', 'baz' ]`). The block should return an array, the first item of which is the item's metadata and the second item is the actual content. nanoc3 will then go ahead and create the item. On the other hand, if a `Nanoc3::TemplateError` is raised (as in, `raise Nanoc3::TemplateError.new("Must specify an argument for the title")`), its message will be displayed to the user and the item will not be created.
 
 A blog site could use this template:
 
-	define_template :article do |path, title|
-	  raise Nanoc3::TemplateError.new("Please specify a post title after the item path") if title.nil?
-	  return [ {
-	    :kind => 'article',
-	    :created_at => DateTime.now,
-	    :title => title
-	  }, "A new post." ]
-	end
+```ruby
+define_template :article do |path, title|
+  raise Nanoc3::TemplateError.new("Please specify a post title after the item path") if title.nil?
+  return [ {
+    :kind => 'article',
+    :created_at => DateTime.now,
+    :title => title
+  }, "A new post." ]
+end
+```
 
 ~ _LeafStorm_
 
@@ -94,16 +106,18 @@ It is somewhat easy to do this with Rake, although not terribly so. Passing comm
 
 … is possible using a rake task like this:
 
-	task :create_item do
-	  site = Nanoc3::Site.new('.')
-	  site.load_data
+```ruby
+task :create_item do
+  site = Nanoc3::Site.new('.')
+  site.load_data
 
-	  site.data_sources[0].create_item(
-	    "default content goes here",
-	    { :title => ENV['title'] },
-	    ENV['path']
-	  )
-	end
+  site.data_sources[0].create_item(
+    "default content goes here",
+    { :title => ENV['title'] },
+    ENV['path']
+  )
+end
+```
 
 This can be improved a bit: for example, templates could then be defined using a `define_template` method that generates tasks like the one above.
 
@@ -116,9 +130,11 @@ Convenience helpers for default route idioms
 
 Often, routes just set the extension based on the kind of item :
 
-	route '/stylesheets/*/' do
-	  item.identifier.chop + '.css'
-	end
+```ruby
+route '/stylesheets/*/' do
+  item.identifier.chop + '.css'
+end
+```
 
 I suppose there are a few other cases like that, but here a quick extension: 'css' rather than chopping and appending to the identifier explicitly would be quite nice.
 
@@ -126,38 +142,43 @@ I suppose there are a few other cases like that, but here a quick extension: 'cs
 
 The routing rules could indeed use some cleanup. Do you mean something along the lines of
 
-	route '/stylesheets/*/' do
-	  extension 'css'
-	  in_directory false
-	end
+```ruby
+route '/stylesheets/*/' do
+  extension 'css'
+  in_directory false
+end
 
-	route '*' do
-	  extension 'html'
-	  in_directory true
-	end
-
+route '*' do
+  extension 'html'
+  in_directory true
+end
+```
 The former would cause the file extension to be “css” and it would also prevent a directory from being generated (so no /style/index.css but just /style.css). The latter would set the extension to “html” and the compiled files would be put in a separate directory (so /about/index.html instead of /about.html). What do you think?
 
 ~ _Denis Defreyne_
 
 By the way, you can also use item[:extension] to get the extension of the original item. The following rule would be more general:
 
-	route '/stylesheets/*/' do
-	  item.identifier.chop + item[:extension]
-	end
+```ruby
+route '/stylesheets/*/' do
+  item.identifier.chop + item[:extension]
+end
+```
 
 ~ _Denis Defreyne_
 
 Yes indeed. In fact I have this in default.rb:
 
-	# Route by setting the extension
-	def extension(ext=nil)
-	  e = ext || item[:extension] || ''
-	  e = ".#{e}" unless e.empty?
-	  id = item.identifier.chop
-	  id = "/index" if id.empty?
-	  id + e
-	end
+```ruby
+# Route by setting the extension
+def extension(ext=nil)
+  e = ext || item[:extension] || ''
+  e = ".#{e}" unless e.empty?
+  id = item.identifier.chop
+  id = "/index" if id.empty?
+  id + e
+end
+```
 
 My point is rather to provide a convenient method to do that out of the box and make routing rules more abstract and readable.
 
@@ -191,20 +212,24 @@ proposal.
 
 Lastly, another sample of rules that this change would simplify:
 
-    # Pass through other static resources unchanged
-      compile '/static/*/' do
-    end
-    
-    route '/static/*/' do
-      item.identifier.chop + '.' + item[:extension]
-    end
+```ruby
+# Pass through other static resources unchanged
+compile '/static/*/' do
+end
+
+route '/static/*/' do
+  item.identifier.chop + '.' + item[:extension]
+end
+```
 
 Would be reduced to:
 
-    # Pass through other static resources unchanged
-    compile '/static/*/' do
-      write item.identifier.chop + '.' + item[:extension]
-    end
+```ruby
+# Pass through other static resources unchanged
+compile '/static/*/' do
+  write item.identifier.chop + '.' + item[:extension]
+end
+```
 
 Though perhaps relabeling the block to `process` might better convey the
 unified approach? The only change would be semantic, not functional, but I
@@ -218,13 +243,15 @@ Rule passing
 
 It would be nice to have a method in the compile/route rule DSL, nominally #pass, which aborts processing the current rule body and resumes matching at the next rule. An example of using this is routing binary items:
 
-    route '*' do
-      pass unless item.binary?
-      item.identifier.chop
-    end
+```ruby
+route '*' do
+  pass unless item.binary?
+  item.identifier.chop
+end
 
-    route '/...' do
-    end
+route '/...' do
+end
+```
 
 ~ _coderanger_
 
