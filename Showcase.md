@@ -30,5 +30,6 @@ This is a list of web sites powered by nanoc.
 * [Ejinjue](http://ejinjue.org/)
 * [Exodia](http://exodia.in/)
 * [blog.sigurdhsson.org](http://blog.sigurdhsson.org) (source available [on Bitbucket](http://bitbucket.org/urdh/sigurdhsson-blog))
+* [spooner.github.com](http://spooner.github.com) (source available [on Github](https://github.com/Spooner/spooner.github.com/tree/generator))
 
 Feel free to add your own site to the list!
