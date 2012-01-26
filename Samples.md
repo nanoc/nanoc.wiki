@@ -33,3 +33,8 @@ Schof.org
 blog.sigurdhsson.org
 ---------
 [Site](http://blog.sigurdhsson.org/) and [Mercurial repository](http://bitbucket.org/urdh/sigurdhsson-blog)
+
+developer.github.com/v3
+---------
+
+[Api github v3 documentation](http://developer.github.com/v3) with [source on github](https://github.com/github/developer.github.com)
