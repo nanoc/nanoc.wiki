@@ -3,6 +3,8 @@ This page is meant to collect ideas for future versions of nanoc. Depending on w
 Easy way to render one item inside another
 ------------------------------------------
 
+**Status**: Resolved
+
 That is, items as partials. The following seems unwieldy (although of course it can be wrapped in a helper)
 
 ```ruby
@@ -18,6 +20,8 @@ child = @item.children.find { |c| c.identifier == @item.identifier + name + '/' 
 ```
 
 Perhaps want Item#child method. If we have identifiers as paths, then we might also want to find sibling, e.g. /foo/about.html -> /foo/bar.css
+
+~ _(unknown)_
 
 This will be partially resolved in nanoc 3.1. Getting the content of an item rep will be easier. Compare the old and the new ways:
 
@@ -43,6 +47,8 @@ child = @item.children.find { |c| c.identifier.components[-1] == name }
 
 create_code_snippet DataSource method
 ---------------------------------------
+
+**Status**: Resolved
 
 This method could be implemented by DataSources, and it would create a new code snippet. The signature would be `create_code_snippet(content, filename)` - for example,
 
