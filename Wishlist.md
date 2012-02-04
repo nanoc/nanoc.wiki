@@ -284,3 +284,4 @@ Miscellaneous ideas
 
 * **Visualising the dependency graph** - It would be useful to allow the dependecy graph to be visualised in order to find items that have a large amount of dependencies. ~ _ddfreyne_
 * **Incremental compilation** - Currently, when a compilation process is interrupted, it has to be restarted from scratch. Partial recompilation may save time. ~ _ddfreyne_
+* **Make adding new files not cause dependencies from all items** - Adding dependencies from all items onto the new items is a correct solution, but not optimal. Perhaps only items that access @items should be considered relevant for this.~_ddfreyne_
