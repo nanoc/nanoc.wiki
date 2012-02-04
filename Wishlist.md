@@ -278,3 +278,9 @@ Supporting multiple environments would require separate `tmp/` directories for e
 Environments could also be useful for the `deploy` command: when deploying with target `production`, it could recompile the site for production and then upload, so that you don’t accidentally upload a staging version (with different URLs to the assets server for example).
 
 ~ _ddfreyne_
+
+Miscellaneous ideas
+-------------------
+
+* **Visualising the dependency graph** - It would be useful to allow the dependecy graph to be visualised in order to find items that have a large amount of dependencies. ~ _ddfreyne_
+* **Incremental compilation** - Currently, when a compilation process is interrupted, it has to be restarted from scratch. Partial recompilation may save time. ~ _ddfreyne_
