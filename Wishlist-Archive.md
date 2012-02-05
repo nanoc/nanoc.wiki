@@ -72,3 +72,8 @@ end
 ```
 
 ~ _Denis Defreyne_
+
+Miscellaneous ideas
+-------------------
+
+* **Make compile the default command** - Makes it slightly easier to compile. ~ _ddfreyne_, _VitamineD_
