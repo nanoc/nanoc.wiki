@@ -212,6 +212,13 @@ Environments could also be useful for the `deploy` command: when deploying with 
 
 ~ _ddfreyne_
 
+Wordpress data source
+---------------------
+
+Probably hard to accomplish, but here we go anyway: write a data source that reads Wordpress items and layouts so that a Wordpress site can be compiled with nanoc. This would require some way of executing PHP code in Ruby, perhaps using [Phuby](https://github.com/tenderlove/phuby).
+
+~ _ddfreyne_
+
 Miscellaneous ideas
 -------------------
 
