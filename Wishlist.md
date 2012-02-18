@@ -117,6 +117,20 @@ My point is rather to provide a convenient method to do that out of the box and 
 
 ~ _cDlm_
 
+With merged compilation and routing rules (which will arrive in a future version some time), this probably needs to look like this:
+
+```ruby
+compile '/foo/*/' do
+  # Write /foo/abc/ to /foo/abc.ext
+  write :in_directory => false
+end
+
+compile '/bar/*/' do
+  # Same as above
+  write item.identifier.chop + (item[:extension] ? '.' + item[:extension] : '')
+end
+```
+
 Multideployers
 --------------
 
