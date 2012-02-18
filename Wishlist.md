@@ -1,4 +1,4 @@
-This page is meant to collect ideas for future versions of nanoc. Depending on whether it can be incorporated into the next minor or next major version, these will be moved to [[4.0 Development]] or [[3.3 Development]]. Feel free to add your own ideas to this page.
+This page is meant to collect ideas for future versions of nanoc. Depending on whether it can be incorporated into the next minor or next major version, these will be moved to [[4.0 Development]] or [[3.4 Development]]. Feel free to add your own ideas to this page.
 
 Item Templates
 --------------
