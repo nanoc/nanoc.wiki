@@ -131,6 +131,8 @@ compile '/bar/*/' do
 end
 ```
 
+~ _Denis Defreyne_
+
 Multideployers
 --------------
 
