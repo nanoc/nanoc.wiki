@@ -242,3 +242,4 @@ Miscellaneous ideas
 * **Incremental compilation** - Currently, when a compilation process is interrupted, it has to be restarted from scratch. Partial recompilation may save time. ~ _ddfreyne_
 * **Make adding new files not cause dependencies from all items** - Adding dependencies from all items onto the new items is a correct solution, but not optimal. Perhaps only items that access @items should be considered relevant for this. ~ _ddfreyne_
 * **pandoc integration** - See [this pandoc wrapper for Ruby](https://github.com/alphabetum/pandoc-ruby). ~ _ddfreyne_
+* **Categories of commands** - A “core” category would include commands such as `create_site` and `compile`, while `validate_links` would be parts of an “extra” category. ~_ddfreyne_
