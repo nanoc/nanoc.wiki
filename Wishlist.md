@@ -238,7 +238,7 @@ Probably hard to accomplish, but here we go anyway: write a data source that rea
 Explain command
 ---------------
 
-An “explain” command that explains what items exist, how they are filtered, laid out and where they are written to would be useful to debug problems. Sample output (from @justinc):
+An “explain” command that explains what items exist, how they are filtered, laid out and where they are written to would be useful to debug problems. Sample output (from @justinclift):
 
 ```
 $ nanoc explain
@@ -283,6 +283,18 @@ $ nanoc explain foo.html
 $ nanoc explain output/foo/index.html
 $ nanoc explain /foo/
 ```
+
+~ @ddfreyne, @justinclift
+
+Better error reporting
+----------------------
+
+nanoc’s error reporting is not ideal for a few reasons.
+
+* The terminal output is too big, so users lose overview of what has happened and what went wrong.
+* The error log does not include enough data to identify what the problem may be.
+
+I propose that the terminal output should be reduced by only writing the first 10 line of the stack trace, and by removing extra information such as the ruby and nanoc versions. There should be crashlog file that contains all data, and more (including for example a list of all gems and their versions) so that people can attach this crashlog in e-mails to get a better idea of whether something outside of nanoc is wrong, and to be able to reproduce the issue by recreating the environment in which nanoc crashes.
 
 ~ @ddfreyne, @justinclift
 
