@@ -138,7 +138,7 @@ Multideployers
 
 The deployers are useful, but sometimes one part of the site is deployed to one location (e.g. the site itself) while another part is deployed elsewhere (e.g. assets). Ideally, nanoc’s deployers should be able to cope with that.
 
-~ _ddfreyne_
+~ @ddfreyne
 
 Merged compilation and routing rules
 ------------------------------------
@@ -206,7 +206,7 @@ end
 
 I know Sinatra has such a feature for their rules (also called `#pass`) but I have never found a good use case for it in Sinatra nor nanoc. Can you provide an example where this would be useful?
 
-~ _ddfreyne_
+~ @ddfreyne
 
 Amend site configuration via command line
 ----------------------------------------
@@ -226,14 +226,14 @@ Supporting multiple environments would require separate `tmp/` directories for e
 
 Environments could also be useful for the `deploy` command: when deploying with target `production`, it could recompile the site for production and then upload, so that you don’t accidentally upload a staging version (with different URLs to the assets server for example).
 
-~ _ddfreyne_
+~ @ddfreyne
 
 Wordpress data source
 ---------------------
 
 Probably hard to accomplish, but here we go anyway: write a data source that reads Wordpress items and layouts so that a Wordpress site can be compiled with nanoc. This would require some way of executing PHP code in Ruby, perhaps using [Phuby](https://github.com/tenderlove/phuby).
 
-~ _ddfreyne_
+~ @ddfreyne
 
 Explain command
 ---------------
@@ -284,13 +284,13 @@ $ nanoc explain output/foo/index.html
 $ nanoc explain /foo/
 ```
 
-~ @ddfreyne, @justinc
+~ @ddfreyne, @justinclift
 
 Miscellaneous ideas
 -------------------
 
-* **Visualising the dependency graph** - It would be useful to allow the dependecy graph to be visualised in order to find items that have a large amount of dependencies. ~ _ddfreyne_
-* **Incremental compilation** - Currently, when a compilation process is interrupted, it has to be restarted from scratch. Partial recompilation may save time. ~ _ddfreyne_
-* **Make adding new files not cause dependencies from all items** - Adding dependencies from all items onto the new items is a correct solution, but not optimal. Perhaps only items that access @items should be considered relevant for this. ~ _ddfreyne_
-* **pandoc integration** - See [this pandoc wrapper for Ruby](https://github.com/alphabetum/pandoc-ruby). ~ _ddfreyne_
-* **Categories of commands** - A “core” category would include commands such as `create_site` and `compile`, while `validate_links` would be parts of an “extra” category. ~_ddfreyne_
+* **Visualising the dependency graph** - It would be useful to allow the dependecy graph to be visualised in order to find items that have a large amount of dependencies. ~ @ddfreyne
+* **Incremental compilation** - Currently, when a compilation process is interrupted, it has to be restarted from scratch. Partial recompilation may save time. ~ @ddfreyne
+* **Make adding new files not cause dependencies from all items** - Adding dependencies from all items onto the new items is a correct solution, but not optimal. Perhaps only items that access @items should be considered relevant for this. ~ @ddfreyne
+* **pandoc integration** - See [this pandoc wrapper for Ruby](https://github.com/alphabetum/pandoc-ruby). ~ @ddfreyne
+* **Categories of commands** - A “core” category would include commands such as `create_site` and `compile`, while `validate_links` would be parts of an “extra” category. ~ @ddfreyne
