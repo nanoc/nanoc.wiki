@@ -8,6 +8,7 @@ This is a list of web sites powered by nanoc.
 * [De tablero](http://detablero.com/)
 * [D'ni Restoration Archive](http://drcarch.thecitadel.nl/)
 * [GitHub API documentation](http://developer.github.com/)
+* [hans.gerwitz](http://hans.gerwitz.com/about.html) (source upon request)
 * [Myst Online](http://mystonline.com/)
 * [nanoc](http://nanoc.stoneship.org/) (obviously)
 * [PointlessOne](http://pointlessone.org/)
