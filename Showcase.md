@@ -14,6 +14,7 @@ This is a list of web sites powered by nanoc.
 * [PointlessOne](http://pointlessone.org/)
 * [RoRCraft](http://www.rorcraft.com/)
 * [Stoneship](http://stoneship.org/)
+* [Flattr API documentation](http://developers.flattr.net)
 * [The Shaker](http://the-shaker.com/)
 * [tomtaylor.co.uk](http://tomtaylor.co.uk/)
 * [Tor Damian . com](http://tordamian.com/)
