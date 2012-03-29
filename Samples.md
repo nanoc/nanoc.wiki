@@ -34,6 +34,10 @@ blog.sigurdhsson.org
 ---------
 [Site](http://blog.sigurdhsson.org/) and [Mercurial repository](http://bitbucket.org/urdh/sigurdhsson-blog)
 
+ithaca.arpinum.org (personal blog)
+---------
+[Site](http://ithaca.arpinum.org) and [source on Github](https://github.com/telemachus/ithaca)
+
 developer.github.com/v3
 ---------
 
