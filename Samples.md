@@ -38,3 +38,8 @@ developer.github.com/v3
 ---------
 
 [Api github v3 documentation](http://developer.github.com/v3) with [source on github](https://github.com/github/developer.github.com)
+
+Flattr API Documentation http://developers.flattr.net/
+---------
+
+[Flattr API v2 documentation](http://developers.flattr.net) is built with nanoc. Both the [source code](http://github.com/flattr/developers.flattr.net) and the [site](http://developers.flattr.net) is hosted on GitHub.
