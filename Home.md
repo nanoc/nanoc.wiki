@@ -7,15 +7,19 @@ Welcome to the nanoc wiki! You're encouraged to contribute—simply start writin
 * Tips
   * [[Extending the Atom Feed with tags and a PubSubHubbub link]]
 
-Development-related pages
--------------------------
+Future
+------
 
 * [[Wishlist]] - a collection of ideas that you would like to see in nanoc at some point
 * [[4.0 Development]] - brainstorming for the distant-future 4.0 release
   * [[4.0 Modularising nanoc]]
-* [[3.4 Development]] - brainstorming for the 3.4 release
-* [[3.3 Development]] - brainstorming for the 3.3 release
-* [[3.2 Development]] - brainstorming for the 3.2 release
+
+Release brainstorming
+---------------------
+
+* [[3.4 Development]] - **to be released**
+* [[3.3 Development]] - **released**
+* [[3.2 Development]] - **released**
   * [[3.2 Improved Performance]]
   * [[3.2 Architectural Changes]]
   * [[3.2 Compilation Process]]
