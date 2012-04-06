@@ -7,8 +7,8 @@ Welcome to the nanoc wiki! You're encouraged to contribute—simply start writin
 * Tips
   * [[Extending the Atom Feed with tags and a PubSubHubbub link]]
 
-Future
-------
+Future goals
+------------
 
 * [[Wishlist]] - a collection of ideas that you would like to see in nanoc at some point
 * [[4.0 Development]] - brainstorming for the distant-future 4.0 release
