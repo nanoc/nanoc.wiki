@@ -39,5 +39,6 @@ This is a list of web sites powered by nanoc.
 * [justinhileman.com](http://justinhileman.com)
 * [ofca home](http://lukaszkups.pl)
 * [theLogbox.com](http://thelogbox.com)
+* [Lango Hansen Landscape Architects](http://www.langohansen.com/)
 
 Feel free to add your own site to the list!
