@@ -1,4 +1,6 @@
-This page is meant to collect ideas for future versions of nanoc. Depending on whether it can be incorporated into the next minor or next major version, these will be moved to [[4.0 Development]] or [[3.4 Development]]. Feel free to add your own ideas to this page.
+This page is meant to collect ideas for future versions of nanoc. Depending on whether it can be incorporated into the next minor or next major version, these will be moved to [[4.0 Development]] or [[3.4 Development]].
+
+Feel free to add your own ideas to this page! Also feel free to add your GitHub username (e.g. @ddfreyne) to the items you case about.
 
 Item Templates
 --------------
@@ -244,6 +246,11 @@ Miscellaneous ideas
 * **pandoc integration** - See [this pandoc wrapper for Ruby](https://github.com/alphabetum/pandoc-ruby). ~ @ddfreyne
 * **Categories of commands** - A “core” category would include commands such as `create_site` and `compile`, while `validate_links` would be parts of an “extra” category. ~ @ddfreyne
 * **Pluggable colorizers** - Adding a new colorizer should not require patching the colorizer filter. Perhaps an abstract `Colorizer` class that implements a `#run(content, params={})` method would be useful. ~ @ddfreyne
+
+Static data source
+------------------
+
+Also see #58. Basically, there should be a way to let identifiers include the file extension.
 
 Other useful projects
 ---------------------
