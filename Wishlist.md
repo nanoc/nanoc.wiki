@@ -309,7 +309,6 @@ On a large site, the output from `nanoc compile` is very noisy, and hard to grok
 * At the end of each row, outputting a `15/1500 (1%)` summary.
 * Adding multiple levels of verbosity; possibly `--verbose` doing the line-by-line as it compiles version that `nanoc compile` currently uses and add a `--debug` for even more verbose debugging info.
 
-
 Miscellaneous ideas
 -------------------
 
@@ -319,3 +318,8 @@ Miscellaneous ideas
 * **pandoc integration** - See [this pandoc wrapper for Ruby](https://github.com/alphabetum/pandoc-ruby). ~ @ddfreyne
 * **Categories of commands** - A “core” category would include commands such as `create_site` and `compile`, while `validate_links` would be parts of an “extra” category. ~ @ddfreyne
 * **Pluggable colorizers** - Adding a new colorizer should not require patching the colorizer filter. Perhaps an abstract `Colorizer` class that implements a `#run(content, params={})` method would be useful. ~ @ddfreyne
+
+Other useful projects
+---------------------
+
+* [Create](http://createjs.org/) - web-based editing interface; perhaps useful for a nanoc-based GUI
