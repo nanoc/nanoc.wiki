@@ -322,4 +322,6 @@ Miscellaneous ideas
 Other useful projects
 ---------------------
 
-* [Create](http://createjs.org/) - web-based editing interface; perhaps useful for a nanoc-based GUI
+* Web-based editing interfaces (useful for a nanoc GUI)
+  * [Create](http://createjs.org/)
+  * [Copycopter](https://github.com/copycopter/copycopter-server)
