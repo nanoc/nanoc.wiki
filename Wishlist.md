@@ -152,6 +152,19 @@ I know Sinatra has such a feature for their rules (also called `#pass`) but I ha
 
 ~ @ddfreyne
 
+As discussed on IRC, I believe this approach has two disadvantages:
+
+1. This would only be syntactic sugar and would therefore add unnecessary complexity; and
+2. it will make routing rules harder to understand, because there could be more than one matching routing rule, meaning you’d have to read them all to know which one handles a given item.
+
+An alternative would be to provide a conditional block to rules, like this:
+
+```ruby
+route '*', :if => ->{ item[:kind] == 'article' } do
+  # ... code here ...
+end
+```
+
 Amend site configuration via command line
 ----------------------------------------
 
