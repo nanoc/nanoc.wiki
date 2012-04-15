@@ -175,7 +175,8 @@ Catch-all for representations
 ```ruby
 route "*", :rep => "*", :if => lambda { DATA_TYPES.include?(item[:kind]) } do
   nil
-end```
+end
+```
 
 … just to have one rule that nukes all of my internal date types.
 
