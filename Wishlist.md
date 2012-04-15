@@ -165,6 +165,22 @@ route '*', :if => ->{ item[:kind] == 'article' } do
 end
 ```
 
+~ @ddfreyne
+
+Catch-all for representations
+-----------------------------
+
+`route "...", :rep => "*"` would be really nice to clean things up. Or, in the full syntax discussed here it would be:
+
+```ruby
+route "*", :rep => "*", :if => lambda { DATA_TYPES.include?(item[:kind]) } do
+  nil
+end```
+
+… just to have one rule that nukes all of my internal date types.
+
+~ @coderanger
+
 Amend site configuration via command line
 ----------------------------------------
 
