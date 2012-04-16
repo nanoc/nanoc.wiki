@@ -229,3 +229,4 @@ Other useful projects
 * Web-based editing interfaces (useful for a nanoc GUI)
   * [Create](http://createjs.org/)
   * [Copycopter](https://github.com/copycopter/copycopter-server)
+  * [CodeMirror](http://codemirror.net/) - for code, not content
