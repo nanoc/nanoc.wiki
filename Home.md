@@ -10,7 +10,7 @@ Future goals
 
 * [[Wishlist]] - a collection of ideas that you would like to see in nanoc at some point
   * [[Wishlist Archive]] - for obsolete and resolved ideas
-  * [[Wishlist - Issue Checks]]
+  * [[Wishlist: Issue Checks]]
 * [[4.0 Development]] - brainstorming for the distant-future 4.0 release
   * [[4.0 Modularising nanoc]]
 * [[Improved dependency tracking]]
