@@ -41,5 +41,6 @@ This is a list of web sites powered by nanoc.
 * [theLogbox.com](http://thelogbox.com)
 * [Lango Hansen Landscape Architects](http://www.langohansen.com/)
 * [remline.de](http://remline.de)
+* [Max Li](http://www.maxli.org)
 
 Feel free to add your own site to the list!
