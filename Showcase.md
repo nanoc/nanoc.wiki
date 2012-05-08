@@ -12,6 +12,7 @@ This is a list of web sites powered by nanoc.
 * [Myst Online](http://mystonline.com/)
 * [nanoc](http://nanoc.stoneship.org/) (obviously)
 * [PointlessOne](http://pointlessone.org/)
+* [remline.de](http://remline.de)
 * [RoRCraft](http://www.rorcraft.com/)
 * [Stoneship](http://stoneship.org/)
 * [Flattr API documentation](http://developers.flattr.net)
@@ -40,7 +41,6 @@ This is a list of web sites powered by nanoc.
 * [ofca home](http://lukaszkups.pl)
 * [theLogbox.com](http://thelogbox.com)
 * [Lango Hansen Landscape Architects](http://www.langohansen.com/)
-* [remline.de](http://remline.de)
 * [Max Li](http://www.maxli.org)
 
 Feel free to add your own site to the list!
