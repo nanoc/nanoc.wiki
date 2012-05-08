@@ -209,6 +209,17 @@ Probably hard to accomplish, but here we go anyway: write a data source that rea
 
 ~ @ddfreyne
 
+
+Support for updating data sources
+---------------------------------
+
+I have a data source which pulls down my current GitHub project list and stashes it in a YAML file. These projects are then exposed as items in my site. In the past, I used a rake task to update the YAML file. I have since hijacked `Nanoc::DataSource::update`, which was obviously not what it was intended for :)
+
+I would like a first-class mechanism for updating data source content. I could add a command to do it myself, but this makes my data source harder to distribute (user must add a `/commands/` file as well as `/lib/`) and it must be reimplemented for each additional "updatable" data source.
+
+~ @bobthecow
+
+
 Miscellaneous ideas
 -------------------
 
