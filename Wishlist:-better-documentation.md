@@ -22,6 +22,8 @@ Please do add your own thoughts. If you add something or vote for something, be 
 	* +1 @ddfreyne (not sure how easy this is for helpers)
 * Document commands on the site, not just on the commandline
 	* +1 @ddfreyne
+* Split the documentation in a book and in a reference. The book should be readable from start to finish, while the reference is very detailed information about one specific subject.
+	* +1 @ddfreyne
 
 ## Inspiration
 
