@@ -25,4 +25,8 @@ Please do add your own thoughts. If you add something or vote for something, be 
 
 ## Inspiration
 
-* [git-scm.com](http://git-scm.com/) - They might say that git is not user friendly, but the site is surprisingly nice!
+* [git-scm.com](http://git-scm.com/) - They might say that git is not user friendly, but the site is surprisingly nice! I especially like the search functionality, where topics are grouped by section.
+
+## Cool software
+
+* [Swiftype](http://swiftype.com/) - a nice, embeddable search engine
