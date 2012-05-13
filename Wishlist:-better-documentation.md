@@ -22,3 +22,7 @@ Please do add your own thoughts. If you add something or vote for something, be 
 	* +1 @ddfreyne (not sure how easy this is for helpers)
 * Document commands on the site, not just on the commandline
 	* +1 @ddfreyne
+
+## Inspiration
+
+* [git-scm.com](http://git-scm.com/) - They might say that git is not user friendly, but the site is surprisingly nice!
