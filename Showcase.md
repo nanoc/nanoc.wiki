@@ -42,5 +42,7 @@ This is a list of web sites powered by nanoc.
 * [theLogbox.com](http://thelogbox.com)
 * [Lango Hansen Landscape Architects](http://www.langohansen.com/)
 * [Max Li](http://www.maxli.org)
+* [Stormz's help](https://help.stormz.me/)
+* [CococoCamp](http://cocococamp.com/) (source available [on Github](https://github.com/stormz/cocococamp))
 
 Feel free to add your own site to the list!
