@@ -30,6 +30,8 @@ Please do add your own thoughts. If you add something or vote for something, be 
     * +1 @ddfreyne
     * that's related to the point above about filters: the book should link to the reference (@cdlm)
     * +1 @bzerangue
+  * Add a small 'cookbook' section that shows how to do common tasks such as having drafts, adding compass, etc.
+
 
 ## Inspiration
 
