@@ -9,6 +9,7 @@ This is a list of web sites powered by nanoc.
 * [D'ni Restoration Archive](http://drcarch.thecitadel.nl/)
 * [GitHub API documentation](http://developer.github.com/)
 * [hans.gerwitz](http://hans.gerwitz.com/about.html) (source upon request)
+* [Italian Ruby Day](http://rubyday.it/)
 * [Myst Online](http://mystonline.com/)
 * [nanoc](http://nanoc.stoneship.org/) (obviously)
 * [PointlessOne](http://pointlessone.org/)
