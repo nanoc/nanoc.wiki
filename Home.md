@@ -12,6 +12,7 @@ Future goals
   * [[Wishlist Archive]] - for obsolete and resolved ideas
   * [[Wishlist: Issue Checks]]
   * [[Wishlist: Better Documentation]]
+  * [[Wishlist: Parallel Compilation]]
 * [[4.0 Development]] - brainstorming for the distant-future 4.0 release
   * [[4.0 Modularising nanoc]]
 * [[Improved dependency tracking]]
