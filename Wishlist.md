@@ -219,6 +219,12 @@ I would like a first-class mechanism for updating data source content. I could a
 
 ~ @bobthecow
 
+Importers
+---------
+
+Importers from WordPress, Jekyll, … would be quite useful.
+
+~ @ddfreyne
 
 Miscellaneous ideas
 -------------------
