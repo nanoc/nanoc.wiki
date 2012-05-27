@@ -234,6 +234,15 @@ Static data source
 
 Also see #58. Basically, there should be a way to let identifiers include the file extension.
 
+Live reload
+-----------
+
+It could be nice to let nanoc auto-refresh the open browser windows when a relevant page has been recompiled. There are a few projects that do this. For example:
+
+* http://thechangelog.com/post/17302017912/livereload-coffeescript-sass-less-and-others-just
+* http://fireapp.handlino.com/
+* http://compass.handlino.com/
+
 Other useful projects
 ---------------------
 
