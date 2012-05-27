@@ -3,18 +3,6 @@ Welcome to the nanoc wiki! You're encouraged to contribute—simply start writin
 * [[Showcase]] - a list of sites built with nanoc
 * [[Samples]] - open-source nanoc sites that can act as a source of inspiration
 
-Future goals
-------------
-
-* [[Wishlist]] - a collection of ideas that you would like to see in nanoc at some point
-  * [[Wishlist Archive]] - for obsolete and resolved ideas
-  * [[Wishlist: Better Documentation]]
-  * [[Wishlist: Improved dependency tracking]]
-  * [[Wishlist: Issue Checks]]
-  * [[Wishlist: Parallel Compilation]]
-* [[4.0 Development]] - brainstorming for the distant-future 4.0 release
-  * [[4.0 Modularising nanoc]]
-
 Release brainstorming
 ---------------------
 
@@ -26,6 +14,18 @@ Release brainstorming
   * [[3.2 Improved Performance]]
   * [[3.2 Architectural Changes]]
   * [[3.2 Compilation Process]]
+
+Future goals
+------------
+
+* [[Wishlist]] - a collection of ideas that you would like to see in nanoc at some point
+  * [[Wishlist Archive]] - for obsolete and resolved ideas
+  * [[Wishlist: Better Documentation]]
+  * [[Wishlist: Improved dependency tracking]]
+  * [[Wishlist: Issue Checks]]
+  * [[Wishlist: Parallel Compilation]]
+* [[4.0 Development]] - brainstorming for the distant-future 4.0 release
+  * [[4.0 Modularising nanoc]]
 
 Tips & Tricks
 -------------
