@@ -20,6 +20,7 @@ Future goals
 Release brainstorming
 ---------------------
 
+* [[3.5 Development]] - **to be released**
 * [[3.4 Development]] - **to be released**
   * [[3.4 Better User Interface]]
 * [[3.3 Development]] - **released**
