@@ -2,8 +2,6 @@ Welcome to the nanoc wiki! You're encouraged to contribute—simply start writin
 
 * [[Showcase]] - a list of sites built with nanoc
 * [[Samples]] - open-source nanoc sites that can act as a source of inspiration
-* Tips
-  * [[Extending the Atom Feed with tags and a PubSubHubbub link]]
 
 Future goals
 ------------
@@ -28,6 +26,13 @@ Release brainstorming
   * [[3.2 Improved Performance]]
   * [[3.2 Architectural Changes]]
   * [[3.2 Compilation Process]]
+
+Tips & Tricks
+-------------
+
+It’s been a bit lonely in here… so feel free to share your tips!
+
+* [[Extending the Atom Feed with tags and a PubSubHubbub link]]
 
 See Also
 --------
