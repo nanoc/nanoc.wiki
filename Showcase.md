@@ -46,5 +46,6 @@ This is a list of web sites powered by nanoc.
 * [Stormz's help](https://help.stormz.me/)
 * [CococoCamp](http://cocococamp.com/) (source available [on Github](https://github.com/stormz/cocococamp))
 * [Psychiatric Report Service](http://www.psychiatricreportservice.com)
+* [American Cynic](http://americancynic.net)
 
 Feel free to add your own site to the list!
