@@ -7,6 +7,7 @@ Release brainstorming
 ---------------------
 
 * [[3.5 Development]] - **to be released**
+  * [[3.4 Issue Checks]]
 * [[3.4 Development]] - **released**
   * [[3.4 Better User Interface]]
   * [[3.4 Cleaning Streams]]
@@ -23,7 +24,6 @@ Future goals
   * [[Wishlist Archive]] - for obsolete and resolved ideas
   * [[Wishlist: Better Documentation]]
   * [[Wishlist: Improved dependency tracking]]
-  * [[Wishlist: Issue Checks]]
   * [[Wishlist: Parallel Compilation]]
 * [[4.0 Development]] - brainstorming for the distant-future 4.0 release
   * [[4.0 Modularising nanoc]]
