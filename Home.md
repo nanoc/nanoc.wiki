@@ -7,7 +7,7 @@ Release brainstorming
 ---------------------
 
 * [[3.5 Development]] - **to be released**
-* [[3.4 Development]] - **to be released soon**
+* [[3.4 Development]] - **released**
   * [[3.4 Better User Interface]]
   * [[3.4 Cleaning Streams]]
 * [[3.3 Development]] - **released**
