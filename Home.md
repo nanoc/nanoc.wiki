@@ -20,7 +20,8 @@ Release brainstorming
 Future goals
 ------------
 
-* [[Wishlist]] - a collection of ideas that you would like to see in nanoc at some point
+* The wishtlist - a collection of ideas that you would like to see in nanoc at some point
+  * [[Wishlist]] - small ideas go here
   * [[Wishlist Archive]] - for obsolete and resolved ideas
   * [[Wishlist: Better Documentation]]
   * [[Wishlist: Improved dependency tracking]]
