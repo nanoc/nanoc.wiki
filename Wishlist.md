@@ -1,4 +1,4 @@
-This page is meant to collect ideas for future versions of nanoc. Depending on whether it can be incorporated into the next minor or next major version, these will be moved to [[4.0 Development]] or [[3.4 Development]]. Resolved and/or obsolete items will be moved to the [[Wishlist Archive]].
+This page is meant to collect ideas for future versions of nanoc. Depending on whether it can be incorporated into the next minor or next major version, these will be moved to [[4.0 Development]] or [[3.5 Development]]. Resolved and/or obsolete items will be moved to the [[Wishlist Archive]].
 
 Feel free to add your own ideas to this page! Also feel free to add your GitHub username (e.g. @ddfreyne) to the items you case about.
 
