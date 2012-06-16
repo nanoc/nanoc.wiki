@@ -35,6 +35,7 @@ Tips & Tricks
 It’s been a bit lonely in here… so feel free to share your tips!
 
 * [[Extending the Atom Feed with tags and a PubSubHubbub link]]
+* [Automatically adding width= and height= to images for faster page loading/rendering](https://gist.github.com/2941419)
 
 See Also
 --------
