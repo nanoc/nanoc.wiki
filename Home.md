@@ -62,7 +62,6 @@ Future goals
   * [[Wishlist: GUI]]
   * [[Wishlist: Improved dependency tracking]]
 * [[4.0 Development]] - brainstorming for the distant-future 4.0 release
-  * [[4.0 Modularising nanoc]]
 
 Tips & Tricks
 -------------
