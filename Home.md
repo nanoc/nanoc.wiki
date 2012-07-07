@@ -38,7 +38,7 @@ The nanoc enhancement proposals (NEPs, inspired by Python) are meant to structur
 * [[NEP-17: Cleaning streams]] **implemented**
 * [[NEP-18: Issue checks]]
 * [[NEP-19: Better web site]]
-* [[NEP-10: Attribute-based dependency tracking]]
+* [[NEP-20: Attribute-based dependency tracking]]
 * [[NEP-21: Merged compilation and routing rules]]
 * [[NEP-22: Better compile output]]
 * [[NEP-23: Dependency querying API]]
@@ -48,7 +48,7 @@ The nanoc enhancement proposals (NEPs, inspired by Python) are meant to structur
 * [[NEP-27: API for blog editing software]]
 * [[NEP-28: Better UI for create_site command]]
 * [[NEP-29: Allow src/ as well as content/]]
-* [[NEP-20: One-time extraction of metadata]]
+* [[NEP-30: One-time extraction of metadata]]
 * [[NEP-31: Do not depend on current working directory]]
 * [[NEP-32: Make nanoc look in parent directories]]
 * [[NEP-33: Modularize nanoc]]
