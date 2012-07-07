@@ -14,8 +14,6 @@ Releases
 nanoc Enhancement Proposals
 ---------------------------
 
-**Warning:** This is a work-in-progress, experimental reorganization.
-
 The nanoc enhancement proposals (NEPs, inspired by Python) are meant to structure ideas for features, enhancements and changes in general in a more formal way. Possible statuses: **pending** (default), **implemented**.
 
 * <del>[[NEP-1: Autocompiler that recompiles on change]]</del> **implemented**
