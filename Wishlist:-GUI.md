@@ -11,3 +11,23 @@ Features
 * Interface for creating, updating, deleting, renaming pages
 * Item “blueprints” to define how an item should behave (blog article, blog archive, homepage, review, …)
 * Version history of everything (likely using git)
+
+### Blueprints example
+
+A site administrator could define a “review” item blueprint, which adds the following constraint to review items:
+
+* The identifier is /reviews/<something>/
+* The item needs the name of the product to review
+* The item needs a rating (an integer from 1 to 5)
+* The item needs an author (default = logged in user)
+* The item needs a review date
+* The item needs a one-line summary (could be used as a title as well)
+
+Links
+-----
+
+Some useful web-based editors:
+
+* [Create](http://createjs.org/)
+* [Copycopter](https://github.com/copycopter/copycopter-server)
+* [CodeMirror](http://codemirror.net/) - for code, not content
