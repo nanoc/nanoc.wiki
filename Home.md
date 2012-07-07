@@ -49,6 +49,11 @@ The nanoc enhancement proposals (NEPs, inspired by Python) are meant to structur
 * [[NEP-23: Routes that depend on compiled content]]
 * [[NEP-24: Importers from various services]]
 * [[NEP-25: API for blog editing software]]
+* [[NEP-26: Better UI for create_site command]]
+* [[NEP-27: Allow src/ as well as content/]]
+* [[NEP-28: One-time extraction of metadata]]
+* [[NEP-29: Do not depend on current working directory]]
+* [[NEP-30: Make nanoc look in parent directories]]
 
 Future goals
 ------------
