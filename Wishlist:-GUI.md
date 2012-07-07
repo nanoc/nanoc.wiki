@@ -31,3 +31,4 @@ Some useful web-based editors:
 * [Create](http://createjs.org/)
 * [Copycopter](https://github.com/copycopter/copycopter-server)
 * [CodeMirror](http://codemirror.net/) - for code, not content
+* [Prose](http://prose.io/)
