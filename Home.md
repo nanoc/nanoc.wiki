@@ -13,9 +13,6 @@ Release brainstorming
   * [[3.4 Cleaning Streams]]
 * [[3.3 Development]] - **released**
 * [[3.2 Development]] - **released**
-  * [[3.2 Improved Performance]]
-  * [[3.2 Architectural Changes]]
-  * [[3.2 Compilation Process]]
 
 nanoc Enhancement Proposals
 ---------------------------
