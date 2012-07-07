@@ -54,6 +54,7 @@ The nanoc enhancement proposals (NEPs, inspired by Python) are meant to structur
 * [[NEP-28: One-time extraction of metadata]]
 * [[NEP-29: Do not depend on current working directory]]
 * [[NEP-30: Make nanoc look in parent directories]]
+* [[NEP-31: Modularize nanoc]]
 
 Future goals
 ------------
