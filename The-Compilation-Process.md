@@ -1,4 +1,4 @@
-3.2 Compilation Process
+The Compilation Process
 =======================
 
 nanoc’s compilation process is not straightforward because many different subsystems are invoked at different points in the process. The purpose of this page is to give insight in the various stages that the compiler goes through. It is mostly intented as reference material for developers who are interested in learning about nanoc’s internals.
