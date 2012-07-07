@@ -24,6 +24,7 @@ Future goals
   * [[Wishlist]] - small ideas go here
   * [[Wishlist Archive]] - for obsolete and resolved ideas
   * [[Wishlist: Better Documentation]]
+  * [[Wishlist: GUI]]
   * [[Wishlist: Improved dependency tracking]]
   * [[Wishlist: Parallel Compilation]]
 * [[4.0 Development]] - brainstorming for the distant-future 4.0 release
