@@ -35,7 +35,7 @@ The nanoc enhancement proposals (NEPs, inspired by Python) are meant to structur
 * [[NEP-12: Better command names]]
 * [[NEP-13: Explain command]]
 * [[NEP-14: Better error reporting]]
-* [[NEP-15: Crash log file]]
+* [[NEP-15: Replace rake tasks with nanoc commands]]
 * [[NEP-16: Better nanoc compile output]]
 * [[NEP-17: Cleaning streams]]
 * [[NEP-18: Issue checks]]
