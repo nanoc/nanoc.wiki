@@ -50,6 +50,7 @@ The nanoc enhancement proposals (NEPs, inspired by Python) are meant to structur
 * [[NEP-32: Make nanoc look in parent directories]]
 * [[NEP-33: Modularize nanoc]]
 * [[NEP-34: Pluggable colorizers]]
+* [[NEP-35: Shell completions]]
 
 Future goals
 ------------
