@@ -17,6 +17,39 @@ Release brainstorming
   * [[3.2 Architectural Changes]]
   * [[3.2 Compilation Process]]
 
+nanoc Enhancement Proposals
+---------------------------
+
+**Warning:** This is a work-in-progress, experimental reorganization.
+
+The nanoc enhancement proposals (NEPs, inspired by Python) are meant to structure ideas for features, enhancements and changes in general in a more formal way.
+
+* NEP-1: Autocompiler that recompiles on change
+* NEP-2: Improved file outdatedness checks
+* NEP-3: Improved layout dependency tracking
+* NEP-4: Storing already compiled content
+* NEP-5: Fine-grained dependency tracking
+* NEP-6: Recording actions necessary for compiling an item
+* NEP-7: Storing compiled snapshots
+* NEP-8: Handling unmet dependencies more efficiently
+* NEP-9: Parallellize the compilation process
+* NEP-10: Reduced number of recursive compilation errors
+* NEP-11: Explain command
+* NEP-12: Better error reporting
+* NEP-13: Crash log file
+* NEP-14: Better nanoc compile output
+* NEP-15: Cleaning streams
+* NEP-16: Issue checks
+* NEP-17: Better web site
+* NEP-18: Attribute-based dependency tracking
+* NEP-19: Merged compilation and routing rules
+* NEP-20: Better compile output
+* NEP-21: Dependency querying API
+* NEP-22: True incremental compilation
+* NEP-23: Routes that depend on compiled content
+* NEP-24: Importers from various services
+* NEP-25: API for blog editing software
+
 Future goals
 ------------
 
