@@ -29,7 +29,7 @@ Please do not add NEPs yourself; put your ideas on the wishlist and they will be
 * [[NEP-9: Parallellize the compilation process]]
 * [[NEP-16: Better nanoc compile output]]
 * [[NEP-19: Better web site]]
-* [[NEP-20: Attribute-based dependency tracking]]
+* NEP-20: **unused**
 * [[NEP-21: Merged compilation and routing rules]]
 * [[NEP-22: Better compile output]]
 * [[NEP-23: Dependency querying API]]
