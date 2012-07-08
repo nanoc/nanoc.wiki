@@ -16,24 +16,32 @@ nanoc Enhancement Proposals
 
 The nanoc enhancement proposals (NEPs, inspired by Python) are meant to structure ideas for features, enhancements and changes in general in a more formal way. Possible statuses: **pending** (default), **implemented**. Please do not add NEPs yourself; put your ideas on the wishlist and they will be converted into NEPs once the idea becomes mature.
 
-* <del>[[NEP-1: Autocompiler that recompiles on change]]</del> **implemented**
-* <del>[[NEP-2: Improved file outdatedness checks]]</del> **implemented**
-* <del>[[NEP-3: Improved layout dependency tracking]]</del> **implemented**
-* <del>[[NEP-4: Storing already compiled content]]</del> **implemented**
-* [[NEP-5: Fine-grained dependency tracking]]
-* <del>[[NEP-6: Recording actions necessary for compiling an item]]</del> **implemented**
-* <del>[[NEP-7: Storing compiled snapshots]]</del> **implemented**
-* <del>[[NEP-8: Handling unmet dependencies more efficiently]]</del> **implemented**
-* [[NEP-9: Parallellize the compilation process]]
-* <del>[[NEP-10: Change architecture]]</del> **implemented**
-* <del>[[NEP-11: Reduced number of recursive compilation errors]]</del> **implemented**
-* <del>[[NEP-12: Better command names]]</del> **implemented**
-* <del>[[NEP-13: Explain command]]</del> **implemented**
-* <del>[[NEP-14: Better error reporting]]</del> **implemented**
-* <del>[[NEP-15: Replace rake tasks with nanoc commands]]</del> **implemented**
-* [[NEP-16: Better nanoc compile output]]
-* <del>[[NEP-17: Cleaning streams]]</del> **implemented**
+### Implemented
+
+* [[NEP-1: Autocompiler that recompiles on change]]
+* [[NEP-2: Improved file outdatedness checks]]
+* [[NEP-3: Improved layout dependency tracking]]
+* [[NEP-4: Storing already compiled content]]
+* [[NEP-6: Recording actions necessary for compiling an item]]
+* [[NEP-7: Storing compiled snapshots]]
+* [[NEP-8: Handling unmet dependencies more efficiently]]
+* [[NEP-10: Change architecture]]
+* [[NEP-11: Reduced number of recursive compilation errors]]
+* [[NEP-12: Better command names]]
+* [[NEP-13: Explain command]]
+* [[NEP-14: Better error reporting]]
+* [[NEP-15: Replace rake tasks with nanoc commands]]
+* [[NEP-17: Cleaning streams]]
+
+### In progress
+
 * [[NEP-18: Issue checks]]
+
+### Pending
+
+* [[NEP-5: Fine-grained dependency tracking]]
+* [[NEP-9: Parallellize the compilation process]]
+* [[NEP-16: Better nanoc compile output]]
 * [[NEP-19: Better web site]]
 * [[NEP-20: Attribute-based dependency tracking]]
 * [[NEP-21: Merged compilation and routing rules]]
