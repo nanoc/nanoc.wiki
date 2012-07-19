@@ -46,3 +46,4 @@ Please do not add NEPs yourself; put your ideas on the wishlist and they will be
 * [[NEP-34: Pluggable colorizers]]
 * [[NEP-35: Shell completions]]
 * [[NEP-36: Open shell on nanoc environment]]
+* [[NEP-37: Replace FSSM with Listen]]
