@@ -30,5 +30,5 @@ Some useful web-based editors:
 
 * [Create](http://createjs.org/)
 * [Copycopter](https://github.com/copycopter/copycopter-server)
-* [CodeMirror](http://codemirror.net/) - for code, not content
-* [Prose](http://prose.io/)
+* [CodeMirror](http://codemirror.net/) - mostly for code, rather than content.  Supports HTML and Markdown.
+* [Prose](http://prose.io/) - A hosted editor for github.com content based on *CodeMirror*.  Has support for Jekyll's YAML front matter so it should be possible to patch to support nanoc attributes equally well.
