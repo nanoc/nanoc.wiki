@@ -49,3 +49,14 @@ Please do not add NEPs yourself; put your ideas on the wishlist and they will be
 * [[NEP-37: Replace FSSM with Listen]]
 * [[NEP-38: Optimise memory usage]]
 * [[NEP-39: Fast way of finding items by identifier]]
+
+Quick wins
+----------
+
+This list contains NEPs (also listed above) that are easy to implement and should provide some nice added value. If you feel like contributing code, this list would be a good place to start!
+
+* [[NEP-26: Importers from various services]]
+* [[NEP-34: Pluggable colorizers]]
+* [[NEP-35: Shell completions]]
+* [[NEP-36: Open shell on nanoc environment]]
+* [[NEP-37: Replace FSSM with Listen]]
