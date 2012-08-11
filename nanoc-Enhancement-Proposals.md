@@ -18,6 +18,7 @@ Please do not add NEPs yourself; put your ideas on the wishlist and they will be
 * [[NEP-14: Better error reporting]]
 * [[NEP-15: Replace rake tasks with nanoc commands]]
 * [[NEP-17: Cleaning streams]]
+* [[NEP-40: Watcher notifications on Mountain Lion]]
 
 ### In progress
 
@@ -50,7 +51,6 @@ Please do not add NEPs yourself; put your ideas on the wishlist and they will be
 * [[NEP-37: Replace FSSM with Listen]]
 * [[NEP-38: Optimise memory usage]]
 * [[NEP-39: Fast way of finding items by identifier]]
-* [[NEP-40: Watcher notifications on Mountain Lion]]
 
 Quick wins
 ----------
@@ -62,4 +62,4 @@ This list contains NEPs (also listed above) that are easy to implement and shoul
 * [[NEP-35: Shell completions]]
 * [[NEP-36: Open shell on nanoc environment]]
 * [[NEP-37: Replace FSSM with Listen]]
-* [[NEP-40: Watcher notifications on Mountain Lion]] **in progress**
+* ~[[NEP-40: Watcher notifications on Mountain Lion]]~ **implemented**
