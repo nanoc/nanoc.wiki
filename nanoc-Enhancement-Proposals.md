@@ -62,4 +62,4 @@ This list contains NEPs (also listed above) that are easy to implement and shoul
 * [[NEP-35: Shell completions]]
 * [[NEP-36: Open shell on nanoc environment]]
 * [[NEP-37: Replace FSSM with Listen]]
-* ~[[NEP-40: Watcher notifications on Mountain Lion]]~ **implemented**
+* ~~[[NEP-40: Watcher notifications on Mountain Lion]]~~ **implemented**
