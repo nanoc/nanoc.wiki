@@ -30,8 +30,40 @@ Please do add your own thoughts. If you add something or vote for something, be 
     * +1 @ddfreyne
     * that's related to the point above about filters: the book should link to the reference (@cdlm)
     * +1 @bzerangue
-  * Add a small 'cookbook' section that shows how to do common tasks such as having drafts, adding compass, etc. @zmanji
+  * Add a small 'cookbook' section that shows how to do common tasks such as having drafts, adding compass, etc.
+    * +1 @zmanji
+    * This already exists in the form of guides on the nanoc site, but it could (should) certainly be expanded. @ddfreyne
 
+## New documentation hierarchy
+
+* Book
+  1. Introduction to nanoc / Preface
+  2. Installing nanoc
+  3. Tutorial / Crash course / Getting started
+  4. Using nanoc
+    1. The command line
+    2. What’s in a site?
+    3. Items
+    4. Layouts
+    5. Rules & the compilation process
+    6. Filters
+    7. Helpers
+  5. Extending nanoc
+    1. Data sources
+    2. Custom filters
+    3. Custom helpers
+    4. Custom commands
+  6. Guides
+    1. Deploying sites
+    2. Paginating articles
+    3. Integrating with Compass
+    4. Using filters on file extensions
+    5. Using binary items effectively
+    6. Creating multilingual sites
+* Reference
+  * Command reference
+  * Filter reference
+  * Helper reference
 
 ## Inspiration
 
