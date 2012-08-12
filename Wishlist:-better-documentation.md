@@ -38,36 +38,46 @@ Please do add your own thoughts. If you add something or vote for something, be 
 
 ## New documentation hierarchy
 
-* Book
-    1. Introduction to nanoc / Preface
-    2. Installing nanoc
-    3. Tutorial / Crash course / Getting started
-    4. Using nanoc
-        0. **What you need** - Knowledge of the commandline, knowledge of Ruby
-        1. The command line
-        2. What’s in a site?
-        3. Items
-        4. Layouts
-        5. Rules & the compilation process
-        6. Filters
-        7. Helpers
-    5. Extending nanoc
-        1. Data sources
-        2. Custom filters
-        3. Custom helpers
-        4. Custom commands
-    6. Guides
-        1. Deploying sites
-        2. Paginating articles
-        3. Integrating with Compass
-        4. Using filters on file extensions
-        5. Using binary items effectively
-        6. Creating multilingual sites
-    7. Glossary
-* Reference
-    * Command reference
-    * Filter reference
-    * Helper reference
+### Book
+
+1. **Preface**
+    1. What nanoc is, how it came to be, what makes it special
+    2. How is this book structured, how it should be read, what conventions are used
+2. **Getting Started**
+    1. **Installing nanoc** - ruby, rubygems, nanoc, bundler, ...
+    2. **What you need** - Knowledge of the commandline, knowledge of Ruby
+    3. **Tutorial part I** - the existing one, perhaps trimmed down and with more references to later subjects
+    4. **Tutorial part II**
+    5. ...
+3. **Using nanoc**
+    1. **What’s in a site?** - The directory structure
+    2. Configuration
+    3. The command line
+    4. Items
+    5. Layouts
+    6. Rules & the compilation process
+    7. Filters
+    8. Helpers
+4. **Extending nanoc**
+    1. Data sources
+    2. Custom filters
+    3. Custom helpers
+    4. Custom commands
+5. **Guides**
+    1. Deploying sites
+    2. Paginating articles
+    3. Integrating with Compass
+    4. Using filters on file extensions
+    5. Using binary items effectively
+    6. Creating multilingual sites
+6. **Glossary**
+
+### Reference
+
+* Command reference
+* Configuration reference
+* Filter reference
+* Helper reference
 
 ## Inspiration
 
