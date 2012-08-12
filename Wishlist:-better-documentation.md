@@ -71,7 +71,9 @@ Please do add your own thoughts. If you add something or vote for something, be 
 
 ## Inspiration
 
-  * [git-scm.com](http://git-scm.com/) - They might say that git is not user friendly, but the site is surprisingly nice! I especially like the search functionality, where topics are grouped by section.
+* [git-scm.com](http://git-scm.com/) - They might say that git is not user friendly, but the site is surprisingly nice! I especially like the search functionality, where topics are grouped by section.
+* [The Sinatra book](http://sinatra-book.gittr.com/)
+* [The Padrino guides](http://www.padrinorb.com/guides/home)
 
 ## Cool software
 
