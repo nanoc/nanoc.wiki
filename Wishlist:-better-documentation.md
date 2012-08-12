@@ -60,6 +60,7 @@ Please do add your own thoughts. If you add something or vote for something, be 
         4. Using filters on file extensions
         5. Using binary items effectively
         6. Creating multilingual sites
+    7. Glossary
 * Reference
     * Command reference
     * Filter reference
