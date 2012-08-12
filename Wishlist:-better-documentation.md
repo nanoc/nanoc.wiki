@@ -56,8 +56,8 @@ Please do add your own thoughts. If you add something or vote for something, be 
     4. Items
     5. Layouts
     6. Rules & the compilation process
-    7. Filters
-    8. Helpers
+    7. **Filters** - what are they, which ones are available + links to their reference documentation
+    8. **Helpers** - what are they, which ones are available + links to their reference documentation
 4. **Extending nanoc**
     1. Data sources
     2. Custom filters
