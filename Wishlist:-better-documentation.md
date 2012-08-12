@@ -78,4 +78,8 @@ Please do add your own thoughts. If you add something or vote for something, be 
 
 ## Cool software
 
-  * [Swiftype](http://swiftype.com/) - a nice, embeddable search engine
+* [Swiftype](http://swiftype.com/) - a nice, embeddable search engine
+
+## References
+
+* [Writing great documentation](http://jacobian.org/writing/great-documentation/)
