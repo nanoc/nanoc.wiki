@@ -33,6 +33,8 @@ Please do add your own thoughts. If you add something or vote for something, be 
   * Add a small 'cookbook' section that shows how to do common tasks such as having drafts, adding compass, etc.
     * +1 @zmanji
     * This already exists in the form of guides on the nanoc site, but it could (should) certainly be expanded. @ddfreyne
+  * Make the documentation as a book, which should be available in different formats (HTML and PDF)
+    * +1 @ddfreyne
 
 ## New documentation hierarchy
 
@@ -41,6 +43,7 @@ Please do add your own thoughts. If you add something or vote for something, be 
     2. Installing nanoc
     3. Tutorial / Crash course / Getting started
     4. Using nanoc
+        0. **What you need** - Knowledge of the commandline, knowledge of Ruby
         1. The command line
         2. What’s in a site?
         3. Items
