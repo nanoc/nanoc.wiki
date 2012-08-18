@@ -51,7 +51,7 @@ Please do not add NEPs yourself; put your ideas on the wishlist and they will be
 * [[NEP-37: Replace FSSM with Listen]]
 * [[NEP-38: Optimise memory usage]]
 * [[NEP-39: Fast way of finding items by identifier]]
-* [[NEP-40: Pluggable watchers]]
+* [[NEP-41: Pluggable watchers]]
 
 Quick wins
 ----------
