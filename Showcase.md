@@ -45,6 +45,7 @@ This is a list of web sites powered by nanoc.
 * [The Shaker](http://the-shaker.com/)
 * [tomtaylor.co.uk](http://tomtaylor.co.uk/)
 * [Tor Damian . com](http://tordamian.com/)
+* [Ugly Betty](http://www.dadt.com/uglybetty/)
 * [UTOPIA](http://www.utopia-projectos.com/)
 * [Wesley Moore](http://www.wezm.net/)
 * [Zaiste!](http://www.zaiste.net/)
