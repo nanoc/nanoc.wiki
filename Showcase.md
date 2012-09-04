@@ -31,6 +31,7 @@ This is a list of web sites powered by nanoc.
 * [Max Li](http://www.maxli.org)
 * [nanoc](http://nanoc.stoneship.org/) (obviously)
 * [ofca home](http://lukaszkups.pl)
+* [OpenSUSE conference](http://conference.opensuse.org)
 * [PointlessOne](http://pointlessone.org/)
 * [Psychiatric Report Service](http://www.psychiatricreportservice.com)
 * [remline.de](http://remline.de)
