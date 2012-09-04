@@ -37,6 +37,7 @@ This is a list of web sites powered by nanoc.
 * [Psychiatric Report Service](http://www.psychiatricreportservice.com)
 * [remline.de](http://remline.de)
 * [RoRCraft](http://www.rorcraft.com/)
+* [RubyWorld Conference 2012](http://www.rubyworld-conf.org/en/)
 * [Sean Davis] (http://watson.nci.nih.gov/~sdavis/)
 * [Sigurdhsson](http://blog.sigurdhsson.org) (source available [on Bitbucket](http://bitbucket.org/urdh/sigurdhsson-blog))
 * [spooner.github.com](http://spooner.github.com) (source available [on Github](https://github.com/Spooner/spooner.github.com/tree/generator))
