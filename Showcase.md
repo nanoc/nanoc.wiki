@@ -15,6 +15,7 @@ This is a list of web sites powered by nanoc.
 * [Ejinjue](http://ejinjue.org/)
 * [Exodia](http://exodia.in/)
 * [Flattr API documentation](http://developers.flattr.net)
+* [FOSDEM 2013](https://fosdem.org/2013/) (Not yet at this time of writing but soon)
 * [Georg Ledermann](http://www.georg-ledermann.de/) (source available [on GitHub](https://github.com/ledermann/georg-ledermann.de))
 * [GitHub API documentation](http://developer.github.com/)
 * [Go for English](http://www.go-for-english.com)
