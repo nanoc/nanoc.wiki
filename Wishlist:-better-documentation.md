@@ -35,6 +35,8 @@ Please do add your own thoughts. If you add something or vote for something, be 
     * This already exists in the form of guides on the nanoc site, but it could (should) certainly be expanded. @ddfreyne
   * Make the documentation as a book, which should be available in different formats (HTML and PDF)
     * +1 @ddfreyne
+  * Include all documentation (= the web site + code documentation) into the nanoc executable, so it can be consulted using a new “nanoc doc” command. This “nanoc doc” command can either start a web server that serves the documentation site, or it can be used to quickly retrieve information on a specific item (e.g. “nanoc doc filter erb” for viewing the erb filter documentation).
+    * +1 @ddfreyne
 
 ## New documentation hierarchy
 
