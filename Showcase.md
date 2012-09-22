@@ -33,6 +33,7 @@ This is a list of web sites powered by nanoc.
 * [Myst Online](http://mystonline.com/)
 * [Max Li](http://www.maxli.org)
 * [nanoc](http://nanoc.stoneship.org/) (obviously)
+* [nukomeet](http://nukomeet.com) ([source](https://github.com/nukomeet/nukomeet.com))
 * [ofca home](http://lukaszkups.pl)
 * [OpenSUSE conference](http://conference.opensuse.org)
 * [PointlessOne](http://pointlessone.org/)
