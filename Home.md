@@ -11,7 +11,7 @@ Releases
 * [[3.3 Development]] - **released**
 * [[3.2 Development]] - **released**
 
-Please see the list of [[nanoc Enhancement Proposals]] to get an overview of what has been developed and what is still remaining on the queue.
+Please see the list of [nanoc enhancement proposals](https://github.com/ddfreyne/neps) to get an overview of what has been developed and what is still remaining on the queue.
 
 Future goals
 ------------
