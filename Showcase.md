@@ -17,7 +17,6 @@ This is a list of web sites powered by nanoc.
 * [Flattr API documentation](http://developers.flattr.net)
 * [FOSDEM 2013](https://fosdem.org/2013/) (Not yet at this time of writing but soon)
 * [genghisapp.com](http://genghisapp.com/)  (source available [on Github](https://github.com/bobthecow/genghisapp.com))
-* [Georg Ledermann](http://www.georg-ledermann.de/) (source available [on GitHub](https://github.com/ledermann/georg-ledermann.de))
 * [GitHub API documentation](http://developer.github.com/)
 * [GitHub](http://www.webmastersitesi.com/haberler/102583-mozilla-bespin-ile-bulutlara-cikiyor.htm)
 * [Go for English](http://www.go-for-english.com)
