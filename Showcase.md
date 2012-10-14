@@ -8,6 +8,7 @@ This is a list of web sites powered by nanoc.
 * [CococoCamp](http://cocococamp.com/) (source available [on Github](https://github.com/stormz/cocococamp))
 * [code.gotgastro.com](http://code.gotgastro.com)
 * [Dataserve](http://www.dataserve.com.au/)
+* [Damien Pollet](http://people.untyped.org/damien.pollet) (source available [on Github](https://github.com/cdlm/website-nanoc))
 * [David Anguita](http://davidanguita.name/) (source available [on Github](https://github.com/danguita/davidanguita.name))
 * [David Goodlad](http://d.goodlad.net/) (source available [on Github](https://github.com/dgoodlad/d.goodlad.net))
 * [De tablero](http://detablero.com/)
