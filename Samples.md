@@ -38,10 +38,10 @@ ithaca.arpinum.org (personal blog)
 ---------
 [Site](http://ithaca.arpinum.org) and [source on Github](https://github.com/telemachus/ithaca)
 
-developer.github.com/v3
----------
+GitHub developer resources
+--------------------------
 
-[Api github v3 documentation](http://developer.github.com/v3) with [source on github](https://github.com/github/developer.github.com)
+[The GitHub API](http://developer.github.com/v3) is made with nanoc ([source](https://github.com/github/developer.github.com))
 
 Flattr API Documentation http://developers.flattr.net/
 ---------
