@@ -36,6 +36,7 @@ This is a list of web sites powered by nanoc.
 * [nanoc](http://nanoc.stoneship.org/) (obviously)
 * [nukomeet](http://nukomeet.com) ([source](https://github.com/nukomeet/nukomeet.com), [blog article](http://nukomeet.com/blog/2012/how_we_use_nanoc/))
 * [ofca home](http://lukaszkups.pl)
+* [Onchange Ecological Furniture](http://www.onchange.eu/)
 * [OpenSUSE conference](http://conference.opensuse.org)
 * [PointlessOne](http://pointlessone.org/)
 * [Psychiatric Report Service](http://www.psychiatricreportservice.com)
