@@ -29,6 +29,7 @@ This is a list of web sites powered by nanoc.
 * [justin hileman dot info](http://justinhileman.info/)
 * [Kittywise](http://kittywise.com)
 * [Lango Hansen Landscape Architects](http://www.langohansen.com/)
+* [Lovely Planet](http://www.lovely-planet.org/)
 * [Monday calendar app](http://mondayapp.com/)
 * [Myst Online](http://mystonline.com/)
 * [Max Li](http://www.maxli.org)
