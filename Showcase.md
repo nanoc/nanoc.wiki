@@ -55,6 +55,7 @@ This is a list of web sites powered by nanoc.
 * [Ugly Betty](http://www.dadt.com/uglybetty/)
 * [UTOPIA](http://www.utopia-projectos.com/)
 * [Wesley Moore](http://www.wezm.net/)
+* [W3CLove developer portal](http://developer.w3clove.com) (source available [on Github](https://github.com/jaimeiniesta/developer.w3clove.com))
 * [Zaiste!](http://www.zaiste.net/)
 
 Feel free to add your own site to the list! Just keep the list sorted alphabetically.
