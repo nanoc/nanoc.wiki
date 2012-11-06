@@ -46,6 +46,7 @@ This is a list of web sites powered by nanoc.
 * [Sean Davis] (http://watson.nci.nih.gov/~sdavis/)
 * [Sigurdhsson](http://blog.sigurdhsson.org) (source available [on Bitbucket](http://bitbucket.org/urdh/sigurdhsson-blog))
 * [spooner.github.com](http://spooner.github.com) (source available [on Github](https://github.com/Spooner/spooner.github.com/tree/generator))
+* [Spree E-Commerce API](http://api.spreecommerce.com/)
 * [Stoneship](http://stoneship.org/)
 * [Stormz's help](https://help.stormz.me/)
 * [theLogbox.com](http://thelogbox.com)
