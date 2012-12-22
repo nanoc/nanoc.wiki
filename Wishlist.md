@@ -198,3 +198,18 @@ It could be nice to let nanoc auto-refresh the open browser windows when a relev
 * http://thechangelog.com/post/17302017912/livereload-coffeescript-sass-less-and-others-just
 * http://fireapp.handlino.com/
 * http://compass.handlino.com/
+
+Data objects
+------------
+
+All content data in nanoc need to be items. Data that is not part of items cannot be used by the dependency tracker.
+
+This can be quite annoying if you want to incorporate structured data from elsewhere, because that structured data will have to be converted into an item, which can be a lot of work and can cause confusion. For example, documenting the commandline interface for nanoc would require converting commands to items.
+
+It may be worth introducing the concept of “data objects”, which would allow arbitrary objects to be used, while still doing dependency tracking. For example:
+
+    <!-- does not generate a dependency -->
+    <%= Nanoc::CLI.root_command.name %>
+
+    <!-- generates a dependency -->
+    <%= do(Nanoc::CLI.root_command).name %>
