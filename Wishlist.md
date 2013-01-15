@@ -213,3 +213,14 @@ It may be worth introducing the concept of “data objects”, which would allow
 
     <!-- generates a dependency -->
     <%= do(Nanoc::CLI.root_command).name %>
+
+Ideas for reducing memory footprint
+-----------------------------------
+
+Originally, nanoc was designed to handle small sites (100ish items). There are people with thousands, sometimes tens of thousands of items. Huge sites fail to compile because of memory usage, and even if they do fail, garbage collection takes up a lot of time.
+
+The main problem is that nanoc loads all items into memory. This needs to be changed.
+
+One way of solving this is allowing data sources to return a stream of items. This way, only one item needs to be in memory at a time. When a dependency arises, e.g. one item includes attributes from another item, the data source can be requested to give the item for the given identifier.
+
+Since this approach would potentially use significantly more I/O, there would need to be an item cache. Additional optimisations could be done, such as letting the datasources asynchronously pre-fetch the next 10 items in the item stream.
