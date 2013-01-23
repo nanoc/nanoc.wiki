@@ -5,6 +5,7 @@ This is a list of web sites powered by nanoc.
 * [BackgrounDRb](http://backgroundrb.rubyforge.org/)
 * [Bioconductor (parts of it)](http://bioconductor.org)
 * [Chinch 'N Bits Webcomic](http://chinchnbits.com/)
+* [CloudFoundy documentation](https://github.com/cloudfoundry/cf-docs)
 * [CococoCamp](http://cocococamp.com/) (source available [on Github](https://github.com/stormz/cocococamp))
 * [code.gotgastro.com](http://code.gotgastro.com)
 * [Dataserve](http://www.dataserve.com.au/)
