@@ -224,3 +224,18 @@ The main problem is that nanoc loads all items into memory. This needs to be cha
 One way of solving this is allowing data sources to return a stream of items. This way, only one item needs to be in memory at a time. When a dependency arises, e.g. one item includes attributes from another item, the data source can be requested to give the item for the given identifier.
 
 Since this approach would potentially use significantly more I/O, there would need to be an item cache. Additional optimisations could be done, such as letting the datasources asynchronously pre-fetch the next 10 items in the item stream.
+
+Intelligent item queries
+------------------------
+
+When a new item is added to a site, nanoc recompiles the entire site, because it cannot accurately estimate the impact of the addition of an item. Archive pages will need to be recompiled when a new article is added, for instance. Thus, all items have a dependency on the new item.
+
+A similar problem appears when one page filters all items based on attributes. For instance, an archive page may find items to include using `@items.select { |i| i[:kind] == 'article' }`. This, however, creates a dependency from the archive item onto all items.
+
+Intelligent queries can solve this problem. Intelligent queries replace the usage of `#select`, as mentioned in the paragraph above, and look more like this:
+
+```ruby
+@items.query(:kind, eq: 'article').and(:author, in: %w( Denis Steve Bill ))
+```
+
+Queries such as these can be stored and reasoned about. When a new item is added, nanoc can look at every item and determine which queries it uses. If and only if any of the queries match an item, a dependency is created.
