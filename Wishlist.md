@@ -266,3 +266,8 @@ compile '*' do
   end
 end
 ```
+
+Overrideable helpers
+--------------------
+
+Helpers provide useful basic functionality, but they are intended to be a starting point for other, more sophisticated helpers. Allowing others to reuse the basic helpers and extend them would be useful. A standard way of extending existing functionality is subclassing, but this would require helpers to be classes.
