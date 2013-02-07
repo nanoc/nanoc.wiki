@@ -239,3 +239,30 @@ Intelligent queries can solve this problem. Intelligent queries replace the usag
 ```
 
 Queries such as these can be stored and reasoned about. When a new item is added, nanoc can look at every item and determine which queries it uses. If and only if any of the queries match an item, a dependency is created.
+
+Selective helpers
+-----------------
+
+Being able to define what helpers you exactly need could be useful for optimising. This way, a changed helper would only impact items that use this helper.
+
+The helpers would need to follow a more strict naming pattern. Each helper needs its own name, defined by the filename. For instance:
+
+```
+helpers/
+  blogging.rb
+  link_to.rb
+lib/
+  somecode.rb
+```
+
+To use a filter, enable it in `Rules`, like this:
+
+```ruby
+compile '*' do
+  filter :erb
+  filter :kramdown
+  using_helper :link_to do
+    layout 'default'
+  end
+end
+```
