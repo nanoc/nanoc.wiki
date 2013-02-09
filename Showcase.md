@@ -18,7 +18,7 @@ This is a list of web sites powered by nanoc.
 * [Exodia](http://exodia.in/)
 * [Flattr API documentation](http://developers.flattr.net)
 * [FluxBB Brasil](http://fluxbb.com.br)
-* [FOSDEM 2013](https://fosdem.org/2013/) (Not yet at this time of writing but soon)
+* [FOSDEM 2013](https://fosdem.org/2013/) (source available [on GitHub](https://github.com/FOSDEM/website))
 * [genghisapp.com](http://genghisapp.com/)  (source available [on GitHub](https://github.com/bobthecow/genghisapp.com))
 * [GitHub API documentation](http://developer.github.com/)
 * [Go for English](http://www.go-for-english.com)
