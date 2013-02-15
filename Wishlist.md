@@ -267,6 +267,14 @@ compile '*' do
 end
 ```
 
+### Alternative
+
+Explicitly calling helpers by name before using them may also solve the issue, and additionally solve namespace collision issues. For example:
+
+```ruby
+helper(:link_to).link_to('Homepage!', @item['/'])
+```
+
 Overrideable helpers
 --------------------
 
