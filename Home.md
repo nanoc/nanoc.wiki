@@ -6,7 +6,8 @@ Welcome to the nanoc wiki! You're encouraged to contribute—simply start writin
 Releases
 --------
 
-* [[3.5 Development]] - **to be released**
+* [[3.6 Development]] - **to be released**
+* [[3.5 Development]] - **released**
 * [[3.4 Development]] - **released**
 * [[3.3 Development]] - **released**
 * [[3.2 Development]] - **released**
