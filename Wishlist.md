@@ -279,3 +279,14 @@ Overrideable helpers
 --------------------
 
 Helpers provide useful basic functionality, but they are intended to be a starting point for other, more sophisticated helpers. Allowing others to reuse the basic helpers and extend them would be useful. A standard way of extending existing functionality is subclassing, but this would require helpers to be classes.
+
+Content kinds
+-------------
+
+nanoc currently has two kinds of content: text and binary. Having more kinds of content would be beneficial for correctness and for speed. For example:
+
+* DOM - contains the parsed HTML as a document object model. Filters that modify HTML could act on the DOM directly, instead of doing a full parse-modify-serialize cycle.
+
+* Kramdown internal representation - Similar to the DOM, but using Kramdown’s internal representation. Again, this would avoid a full parse-modify-serialize cycle.
+
+* Markdown - Since this is a specific kind of text, it would not make sense to run filters on this that expect a different content kind, such as Haml.
