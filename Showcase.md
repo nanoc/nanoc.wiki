@@ -50,6 +50,7 @@ This is a list of web sites powered by nanoc.
 * [RoRCraft](http://www.rorcraft.com/)
 * [rothwell.im stories](http://w.rothwell.im) ([relevant blog post](http://rothwell.im/blog/2013/01/30/static-sites-with-nanoc/))
 * [RubyWorld Conference 2012](http://www.rubyworld-conf.org/en/)
+* [Reudi](http://reudi.com/)
 * [Sean Davis] (http://watson.nci.nih.gov/~sdavis/)
 * [Seth Falcon](http://userprimary.net/) (source available [on GitHub](https://github.com/seth/userprimary.net))
 * [Sigurdhsson](http://blog.sigurdhsson.org) (source available [on Bitbucket](http://bitbucket.org/urdh/sigurdhsson-blog))
