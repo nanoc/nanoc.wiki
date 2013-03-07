@@ -6,6 +6,7 @@ This is a list of web sites powered by nanoc.
 * [Bioconductor (parts of it)](http://bioconductor.org)
 * [Chinch 'N Bits Webcomic](http://chinchnbits.com/)
 * [CloudFoundy documentation](https://github.com/cloudfoundry/cf-docs)
+* [CLUSTERfoo.com](http://clusterfoo.com) (Source available [on Github](http://github.com/CLUSTERfoo/clusterfoo-dot-com))
 * [CococoCamp](http://cocococamp.com/) (source available [on GitHub](https://github.com/stormz/cocococamp))
 * [code.gotgastro.com](http://code.gotgastro.com)
 * [Dataserve](http://www.dataserve.com.au/)
