@@ -6,11 +6,15 @@ Welcome to the nanoc wiki! You're encouraged to contribute—simply start writin
 Releases
 --------
 
-* [[3.6 Development]] - **released**
-* [[3.5 Development]] - **released**
-* [[3.4 Development]] - **released**
-* [[3.3 Development]] - **released**
-* [[3.2 Development]] - **released**
+* 4.x
+  * [[4.0 Development]] - **to be released**
+* 3.x
+  * [[3.7 Development]] - **to be released**
+  * [[3.6 Development]] - **released**
+  * [[3.5 Development]] - **released**
+  * [[3.4 Development]] - **released**
+  * [[3.3 Development]] - **released**
+  * [[3.2 Development]] - **released**
 
 Please see the list of [nanoc enhancement proposals](https://github.com/ddfreyne/neps) to get an overview of what has been developed and what is still remaining on the queue.
 
