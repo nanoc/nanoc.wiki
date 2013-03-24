@@ -36,6 +36,7 @@ It’s been a bit lonely in here… so feel free to share your tips!
 * [[Extending the Atom Feed with tags and a PubSubHubbub link]]
 * [Automatically adding width= and height= to images for faster page loading/rendering](https://gist.github.com/2941419)
 * [Adding categories to a nanoc-powered blog](http://ithaca.arpinum.org/2012/03/30/adding-categories.html)
+* [Adding next/previous links to a Nanoc blog](http://ecarmi.org/writing/next-previous-links-nanoc/)
 * [Converting from Posterous](http://github.com/ericgj/posterous2nanoc)
 * [[The Compilation Process]] - a more in-depth view of how the compiler does its thing
 
