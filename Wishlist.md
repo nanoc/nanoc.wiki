@@ -229,3 +229,25 @@ nanoc currently has two kinds of content: text and binary. Having more kinds of 
 * Kramdown internal representation - Similar to the DOM, but using Kramdown’s internal representation. Again, this would avoid a full parse-modify-serialize cycle.
 
 * Markdown - Since this is a specific kind of text, it would not make sense to run filters on this that expect a different content kind, such as Haml.
+
+Running filters on item parts
+-----------------------------
+
+The `colorize_syntax` filter is awkward. It should be possible to express the individual colorizers as filters, so that we end up with filters like `:pygments`, `:pygmentize`, … etc.
+
+However, running these filters on an item as a whole is problematic: there would be no way to specify different colorisers for different languages.
+
+It should be possible to split item content into multiple sections, that can each be processed in their own way. Something along these lines:
+
+```ruby
+compile '*' do
+  filter :kramdown
+  filter :detect_code_blocks do |lang, content|
+    if lang == 'javascript'
+      filter :pygmentize
+    else
+      filter :coderay
+    end
+  end
+end
+```
