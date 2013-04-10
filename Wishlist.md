@@ -242,3 +242,8 @@ compile '*' do
   end
 end
 ```
+
+Asset generation
+----------------
+
+See the asset registry here: https://github.com/stbuehler/nanoc/commits/release-3.4.x
