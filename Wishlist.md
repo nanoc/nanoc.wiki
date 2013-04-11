@@ -247,3 +247,37 @@ Asset generation
 ----------------
 
 See the asset registry here: https://github.com/stbuehler/nanoc/commits/release-3.4.x
+
+Generated items
+---------------
+
+nanoc and make have some similarities. They are both build systems (and it is possible to compile C code with nanoc, although it is ugly!).
+
+Defining targets in make which can be compiled from a single file is easy. For instance:
+
+```make
+output/blog.html: source/blog.erb.html
+  erb blahblah
+```
+
+This is also easily possible in nanoc. What is _not_ easily possible in nanoc, is generating files that do not have a source file, but rather consist of many different source files that are aggregated together. For instance:
+
+```make
+dist/tetrimentalist: src/foo.c src/bar.c src/qux.c
+  gcc ...
+```
+
+To emulate this in nanoc, you'd need to generate a fake item in nanoc in the preprocess step.
+
+It would be neat if you could define generated items in nanoc as well. Something like this:
+
+```ruby
+years = @items.collect { |i| i[:published_on].year }.uniq
+years.each do |year|
+  target "/blog/archive/#{year}/" do
+    layout :archive
+  end
+end
+```
+
+The 'archive' layout would, in this case, not use <%= yield %> but rather serve as a partial which generates the default content for the archive page.
