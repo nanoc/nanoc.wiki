@@ -46,6 +46,7 @@ This is a list of web sites powered by nanoc.
 * [ofca home](http://lukaszkups.pl)
 * [Onchange Ecological Furniture](http://www.onchange.eu/)
 * [OpenSUSE conference](http://conference.opensuse.org)
+* [PEMPEK.NET](http://pempek.net/)
 * [PointlessOne](http://pointlessone.org/)
 * [Psychiatric Report Service](http://www.psychiatricreportservice.com)
 * [remline.de](http://remline.de)
