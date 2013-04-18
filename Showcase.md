@@ -42,6 +42,7 @@ This is a list of web sites powered by nanoc.
 * [Myst Online](http://mystonline.com/)
 * [Max Li](http://www.maxli.org)
 * [nanoc](http://nanoc.stoneship.org/) (obviously)
+* [nerditya](http://nerditya.com/)(Source available on [GitHub](https://github.com/adibis/nanocBlog))
 * [nukomeet](http://nukomeet.com) ([source](https://github.com/nukomeet/nukomeet.com), [blog article](http://nukomeet.com/blog/2012/how_we_use_nanoc/))
 * [ofca home](http://lukaszkups.pl)
 * [Onchange Ecological Furniture](http://www.onchange.eu/)
