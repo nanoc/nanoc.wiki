@@ -61,7 +61,7 @@ This is a list of web sites powered by nanoc.
 * [Shoby](http://shoby.com/)
 * [spooner.github.com](http://spooner.github.com) (source available [on GitHub](https://github.com/Spooner/spooner.github.com/tree/generator))
 * [Spree E-Commerce API](http://api.spreecommerce.com/)
-* [Starry Hope](http://www.starryhope.com/)
+* [Starry Hope](http://www.starryhope.com/) (source available [on GitHub](https://github.com/jimjimovich/starryhope-nanoc))
 * [Stoneship](http://stoneship.org/)
 * [Stormz's help](https://help.stormz.me/)
 * [theLogbox.com](http://thelogbox.com)
