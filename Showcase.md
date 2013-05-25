@@ -66,6 +66,7 @@ This is a list of web sites powered by nanoc.
 * [Stormz's help](https://help.stormz.me/)
 * [theLogbox.com](http://thelogbox.com)
 * [The Shaker](http://the-shaker.com/)
+* [tihana tamindžić](http://tihanatamindzic.com/) (source available [on GitHub](https://github.com/twin/tihana-tamindzic))
 * [tomtaylor.co.uk](http://tomtaylor.co.uk/)
 * [Tor Damian . com](http://tordamian.com/)
 * [Ugly Betty](http://www.dadt.com/uglybetty/)
