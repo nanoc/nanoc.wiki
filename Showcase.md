@@ -11,6 +11,7 @@ This is a list of web sites powered by nanoc.
 * [code.gotgastro.com](http://code.gotgastro.com)
 * [Dataserve](http://www.dataserve.com.au/)
 * [Damien Pollet](http://people.untyped.org/damien.pollet) (source available [on GitHub](https://github.com/cdlm/website-nanoc))
+* [Daniel's XL Toolbox](http://xltoolbox.sf.net)
 * [Dave Clark](http://clarkdave.net/) (source available [on GitHub](https://github.com/clarkdave/clarkdave.net))
 * [David Anguita](http://davidanguita.name/) (source available [on GitHub](https://github.com/danguita/davidanguita.name))
 * [David Goodlad](http://d.goodlad.net/) (source available [on GitHub](https://github.com/dgoodlad/d.goodlad.net))
