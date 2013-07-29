@@ -55,6 +55,7 @@ This is a list of web sites powered by nanoc.
 * [remline.de](http://remline.de)
 * [RoRCraft](http://www.rorcraft.com/)
 * [rothwell.im stories](http://w.rothwell.im) ([relevant blog post](http://rothwell.im/blog/2013/01/30/static-sites-with-nanoc/))
+* [RubyJams - Coding evenings in Copenhagen](http://copenhagen.rubyjams.org) (source available on [Github](https://github.com/fuzzytern/rubyjams))
 * [RubyWorld Conference 2012](http://www.rubyworld-conf.org/en/)
 * [Reudi](http://reudi.com/)
 * [Sean Davis] (http://watson.nci.nih.gov/~sdavis/)
