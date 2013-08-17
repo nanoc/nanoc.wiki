@@ -289,3 +289,5 @@ Sourcing data
 source :items,   :from => :filesystem, :path => '/content/**/*', :strip => /^content\//
 source :layouts, :from => :filesystem, :path => '/layouts/**/*', :strip => /^layouts\//
 ```
+
+This could entirely replace the data source configuration, and make the data source implementation more flexible since `layouts` and `content` are no longer hardcoded.
