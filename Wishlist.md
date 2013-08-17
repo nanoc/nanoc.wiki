@@ -281,3 +281,11 @@ end
 ```
 
 The 'archive' layout would, in this case, not use <%= yield %> but rather serve as a partial which generates the default content for the archive page.
+
+Sourcing data
+-------------
+
+```ruby
+source :items,   :from => :filesystem, :path => '/content/**/*', :strip => /^content\//
+source :layouts, :from => :filesystem, :path => '/layouts/**/*', :strip => /^layouts\//
+```
