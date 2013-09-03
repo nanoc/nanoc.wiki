@@ -52,6 +52,7 @@ This is a list of web sites powered by nanoc.
 * [PEMPEK.NET](http://pempek.net/)
 * [PointlessOne](http://pointlessone.org/)
 * [Psychiatric Report Service](http://www.psychiatricreportservice.com)
+* [raneksi.github.io](http://raneksi.github.io) (source available [on GitHub](https://github.com/raneksi/site))
 * [remline.de](http://remline.de)
 * [RoRCraft](http://www.rorcraft.com/)
 * [rothwell.im stories](http://w.rothwell.im) ([relevant blog post](http://rothwell.im/blog/2013/01/30/static-sites-with-nanoc/))
