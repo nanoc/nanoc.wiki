@@ -16,8 +16,6 @@ Releases
   * [[3.3 Development]] - **released**
   * [[3.2 Development]] - **released**
 
-Please see the list of [nanoc enhancement proposals](https://github.com/ddfreyne/neps) to get an overview of what has been developed and what is still remaining on the queue.
-
 Future goals
 ------------
 
@@ -27,6 +25,7 @@ Future goals
   * [[Wishlist: Better Documentation]]
   * [[Wishlist: GUI]]
   * [[Wishlist: Improved dependency tracking]]
+  * [nanoc enhancement proposals](https://github.com/ddfreyne/neps) - old list of ideas
 
 Tips & Tricks
 -------------
