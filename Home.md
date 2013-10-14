@@ -38,6 +38,7 @@ It’s been a bit lonely in here… so feel free to share your tips!
 * [Adding next/previous links to a Nanoc blog](http://ecarmi.org/writing/next-previous-links-nanoc/)
 * [Converting from Posterous](http://github.com/ericgj/posterous2nanoc)
 * [[The Compilation Process]] - a more in-depth view of how the compiler does its thing
+* [Sublime Text workflow](http://reganmian.net/blog/2013/10/02/blogging-with-nanoc-easy-workflow-for-embedding-images/) - Ruby/Keyboard Maestro workflow to create posts, insert links and images with [screencast](http://www.youtube.com/watch?v=YcLJmo3r-Ok)
 
 See Also
 --------
