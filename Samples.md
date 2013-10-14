@@ -1,3 +1,7 @@
+Random Stuff that Matters
+-------------------------
+[Personal blog](http://reganmian.net) whose full source [is available on Github](http://github.com/houshuang/blog). Also make the Markdown version of each blog post available with an [MD] link next to the date on each blog post. Shared [a workflow for inserting links and images](http://reganmian.net/blog/2013/10/02/blogging-with-nanoc-easy-workflow-for-embedding-images/).
+
 H3RALD
 ------
 
