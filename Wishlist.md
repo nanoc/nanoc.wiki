@@ -291,3 +291,8 @@ source :layouts, :from => :filesystem, :path => '/layouts/**/*', :strip => /^lay
 ```
 
 This could entirely replace the data source configuration, and make the data source implementation more flexible since `layouts` and `content` are no longer hardcoded.
+
+Rouge syntax colorizer
+----------------------
+
+[Rouge](https://github.com/jayferd/rouge) is a Ruby syntax coloriser. nanoc should support it.
