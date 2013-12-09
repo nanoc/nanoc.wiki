@@ -329,6 +329,7 @@ It would be great to have completions for zsh and bash. If such completions are 
 ```ruby
 require 'nanoc'
 require 'nanoc/cli'
+Nanoc::CLI.setup
 puts Nanoc::CLI.root_command.subcommands.map { |c| c.name }.sort.first(3).join(', ')
 ```
 
@@ -341,6 +342,9 @@ autocompile, compile, create_item
 ### Example 2
 
 ```ruby
+require 'nanoc'
+require 'nanoc/cli'
+Nanoc::CLI.setup
 deploy_cmd = Nanoc::CLI.root_command.subcommands.find { |c| c.name == 'deploy' } deploy_cmd.option_definitions.each { |d| puts "    -%s –%s %s" % [ d[:short], d[:long], d[:desc] ] }
 ```
 
