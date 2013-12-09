@@ -351,3 +351,12 @@ output:
     -L –list list available locations to deploy to
     -n –dry-run show what would be deployed
 ```
+
+Severity setting for `deploy_check`
+-----------------------------------
+
+I have some checks that fail on some files, but they're not a big enough deal to keep me from deploying. I would like to be able to mark some deploy checks as :warning to prevent them from killing the deploy.
+
+    deploy_check :ilinks, :warning 
+
+... or something like that?
