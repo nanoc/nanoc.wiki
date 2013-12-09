@@ -296,3 +296,8 @@ Rouge syntax colorizer
 ----------------------
 
 [Rouge](https://github.com/jayferd/rouge) is a Ruby syntax coloriser. nanoc should support it.
+
+Check whether output paths are unique
+-------------------------------------
+
+Output paths should be unique, but nanoc currently does not enforce it. It would be nice if nanoc did.
