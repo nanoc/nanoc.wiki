@@ -301,3 +301,20 @@ Check whether output paths are unique
 -------------------------------------
 
 Output paths should be unique, but nanoc currently does not enforce it. It would be nice if nanoc did.
+
+DRYly described configuration file
+----------------------------------
+
+The site configuration is described in both `Nanoc::Site` and the `create-site` command. There should be only one place where the site configuration is described.
+
+There should be a way to describe the site configuration options, the default values and the documentation cleanly. Perhaps like this?
+
+```ruby
+{
+  :text_extensions =>
+  {
+    :description => 'Blah blah blah…',
+    :default => [ 'txt', 'md' ]
+  }
+}
+```
