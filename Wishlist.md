@@ -360,3 +360,10 @@ I have some checks that fail on some files, but they're not a big enough deal to
     deploy_check :ilinks, :warning 
 
 ... or something like that?
+
+Check to find files not references internally
+---------------------------------------------
+
+It would be great to have a check that reports files that are not references anywhere within the site.
+
+More detailed discussion: https://github.com/nanoc/nanoc/issues/227
