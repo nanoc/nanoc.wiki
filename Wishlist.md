@@ -367,3 +367,8 @@ Check to find files not references internally
 It would be great to have a check that reports files that are not references anywhere within the site.
 
 More detailed discussion: https://github.com/nanoc/nanoc/issues/227
+
+Sass filter that has access to context
+--------------------------------------
+
+Issue #254 describes a custom Sass filter that provides access to the assigns (items, site, layouts, config, …). It would be useful to have this in nanoc’s default Sass filter.
