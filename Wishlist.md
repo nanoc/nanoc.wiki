@@ -376,3 +376,10 @@ Sass filter that has access to context
 --------------------------------------
 
 Issue #254 describes a custom Sass filter that provides access to the assigns (items, site, layouts, config, …). It would be useful to have this in nanoc’s default Sass filter.
+
+Cleaner `#render` method, `#concat` method
+------------------------------------------
+
+`#concat` (inspired by the [ActionView method with the same name](http://api.rubyonrails.org/classes/ActionView/Helpers/TextHelper.html#method-i-concat)) concats text to the output stream (i.e. something like `def concat(s) ; _erbout << s ; end`).
+
+As for rendering, nanoc should have one method to return the rendered string, and another method to output it (or an argument to the method to choose between those). `#render`’s behavior is weird when a block is passed.
