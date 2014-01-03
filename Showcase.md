@@ -53,7 +53,7 @@ This is a list of web sites powered by nanoc.
 * [PointlessOne](http://pointlessone.org/)
 * [Psychiatric Report Service](http://www.psychiatricreportservice.com)
 * [Random Stuff that Matters](http://reganmian.net/blog) (source available [on Github](https://github.com/houshuang/blog))
-* [raneksi.github.io](http://raneksi.github.io) (source available [on GitHub](https://github.com/raneksi/site))
+* [raine.github.io](http://raine.github.io) (source available [on GitHub](https://github.com/raine/site))
 * [remline.de](http://remline.de)
 * [RoRCraft](http://www.rorcraft.com/)
 * [rothwell.im stories](http://w.rothwell.im) ([relevant blog post](http://rothwell.im/blog/2013/01/30/static-sites-with-nanoc/))
