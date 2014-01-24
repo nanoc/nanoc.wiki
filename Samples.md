@@ -46,3 +46,7 @@ Flattr API Documentation http://developers.flattr.net/
 ---------
 
 [Flattr API v2 documentation](http://developers.flattr.net) is built with nanoc. Both the [source code](http://github.com/flattr/developers.flattr.net) and the [site](http://developers.flattr.net) is hosted on GitHub.
+
+Nanoc-by-lifepillar (site template)
+---------
+A starting point for a site/blog using Zurb Foundation, Font Awesome, MultiMarkdown, and many other goodies. Take a look at the [sample content](http://lifepillar.github.io/nanoc-by-lifepillar/) and the [source code](http://github.com/lifepillar/nanoc-by-lifepillar).
