@@ -155,6 +155,18 @@ Environments could also be useful for the `deploy` command: when deploying with 
 
 ~ @ddfreyne
 
+---------------------------
+
+```
+bundle exec jekyll build --config _config.yml,_config_production.yml,_config_whatever.yml
+```
+
+Support multi envs by providing multiple yaml files. I think the code above explains.
+
+btw, I think you should deprecate `deploy` subcommand just like `create-item` & `watch`, they are too fancy and non-core.
+
+~ @clc3123
+
 Wordpress data source
 ---------------------
 
