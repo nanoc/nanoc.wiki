@@ -3,21 +3,8 @@ Welcome to the nanoc wiki! You're encouraged to contribute—simply start writin
 * [[Showcase]] - a list of sites built with nanoc
 * [[Samples]] - open-source nanoc sites that can act as a source of inspiration
 
-Releases
---------
-
-* 4.x
-  * [[4.0 Development]] - **to be released**
-* 3.x
-  * [[3.7 Development]] - **to be released**
-  * [[3.6 Development]] - **released**
-  * [[3.5 Development]] - **released**
-  * [[3.4 Development]] - **released**
-  * [[3.3 Development]] - **released**
-  * [[3.2 Development]] - **released**
-
-Future goals
-------------
+Ideas & Future goals
+--------------------
 
 See the [Trello board](https://trello.com/b/dlEWOOBW/nanoc-4-0), where ideas are gathered, selected, improved and implemented.
 
