@@ -24,11 +24,6 @@ Miscellaneous ideas
 * **Make adding new files not cause dependencies from all items** - Adding dependencies from all items onto the new items is a correct solution, but not optimal. Perhaps only items that access @items should be considered relevant for this. ~ @ddfreyne
 * **Categories of commands** - A “core” category would include commands such as `create_site` and `compile`, while `validate_links` would be parts of an “extra” category. ~ @ddfreyne
 
-Static data source
-------------------
-
-Also see #58. Basically, there should be a way to let identifiers include the file extension.
-
 Live reload
 -----------
 
