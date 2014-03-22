@@ -1,1 +1,0 @@
-**This page is archived** -- contribute by adding a card on the [Trello board](https://trello.com/b/dlEWOOBW/nanoc-4-0) instead.
