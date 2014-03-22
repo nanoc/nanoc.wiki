@@ -5,6 +5,8 @@ This page collects wishlist items that are obsolete.
 Item Templates
 --------------
 
+**Status**: Resolved
+
 I looked at the old nanoc2 source, and thought of a better way to handle templates. Two main things I didn't like about the old method were:
 
 * There was no way to generate the item attributes dynamically.
@@ -133,7 +135,9 @@ end
 
 ~ _Denis Defreyne_
 
-Miscellaneous ideas
--------------------
+Make compile the default command
+--------------------------------
 
-* **Make compile the default command** - Makes it slightly easier to compile. ~ _ddfreyne_, _VitamineD_
+**Status**: Resolved
+
+Makes it slightly easier to compile. ~ _ddfreyne_, _VitamineD_
