@@ -1,3 +1,5 @@
+**THIS PAGE HAS BEEN ARCHIVED**
+
 nanoc’s documentation is pretty good, but there are several areas that could certainly be improved. This wiki page is meant to collect feedback about the current documentation and ideas for new, improved documentation.
 
 Please do add your own thoughts. If you add something or vote for something, be sure to add your GitHub username.
