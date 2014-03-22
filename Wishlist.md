@@ -23,12 +23,3 @@ Miscellaneous ideas
 * **Visualising the dependency graph** - It would be useful to allow the dependecy graph to be visualised in order to find items that have a large amount of dependencies. ~ @ddfreyne
 * **Make adding new files not cause dependencies from all items** - Adding dependencies from all items onto the new items is a correct solution, but not optimal. Perhaps only items that access @items should be considered relevant for this. ~ @ddfreyne
 * **Categories of commands** - A “core” category would include commands such as `create_site` and `compile`, while `validate_links` would be parts of an “extra” category. ~ @ddfreyne
-
-Live reload
------------
-
-It could be nice to let nanoc auto-refresh the open browser windows when a relevant page has been recompiled. There are a few projects that do this. For example:
-
-* http://thechangelog.com/post/17302017912/livereload-coffeescript-sass-less-and-others-just
-* http://fireapp.handlino.com/
-* http://compass.handlino.com/
