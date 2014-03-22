@@ -11,7 +11,6 @@ See the [Trello board](https://trello.com/b/dlEWOOBW/nanoc-4-0), where ideas are
 Brainstorming:
 
 * [[Brainstorming: GUI for nanoc]]
-* [[Wishlist: Improved dependency tracking]]
 
 Tips & Tricks
 -------------
