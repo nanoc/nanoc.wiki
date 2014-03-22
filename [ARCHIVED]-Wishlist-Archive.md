@@ -1,3 +1,5 @@
+**THIS PAGE HAS BEEN ARCHIVED.** The wishlist is no longer maintained on the nanoc wiki; see the [Trello board](https://trello.com/b/dlEWOOBW/nanoc-4-0) instead.
+
 This page collects resolved wishlist items.
 
 This page collects wishlist items that are obsolete.
