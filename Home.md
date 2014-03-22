@@ -8,10 +8,6 @@ Ideas & Future goals
 
 See the [Trello board](https://trello.com/b/dlEWOOBW/nanoc-4-0), where ideas are gathered, selected, improved and implemented.
 
-Brainstorming:
-
-* [[Brainstorming: GUI for nanoc]]
-
 Tips & Tricks
 -------------
 
