@@ -218,3 +218,41 @@ end
 ```
 
 ~ _Denis Defreyne_
+
+Rule passing
+------------
+
+**Status:** Rejected (deemed unnecessary)
+
+It would be nice to have a method in the compile/route rule DSL, nominally #pass, which aborts processing the current rule body and resumes matching at the next rule. An example of using this is routing binary items:
+
+```ruby
+route '*' do
+  pass unless item.binary?
+  item.identifier.chop
+end
+
+route '/...' do
+end
+```
+
+~ _coderanger_
+
+I know Sinatra has such a feature for their rules (also called `#pass`) but I have never found a good use case for it in Sinatra nor nanoc. Can you provide an example where this would be useful?
+
+~ @ddfreyne
+
+As discussed on IRC, I believe this approach has two disadvantages:
+
+1. This would only be syntactic sugar and would therefore add unnecessary complexity; and
+2. it will make routing rules harder to understand, because there could be more than one matching routing rule, meaning you’d have to read them all to know which one handles a given item.
+
+An alternative would be to provide a conditional block to rules, like this:
+
+```ruby
+route '*', :if => ->{ item[:kind] == 'article' } do
+  # ... code here ...
+end
+```
+
+~ @ddfreyne
