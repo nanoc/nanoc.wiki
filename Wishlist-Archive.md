@@ -265,3 +265,12 @@ Wordpress data source
 Probably hard to accomplish, but here we go anyway: write a data source that reads Wordpress items and layouts so that a Wordpress site can be compiled with nanoc. This would require some way of executing PHP code in Ruby, perhaps using [Phuby](https://github.com/tenderlove/phuby).
 
 ~ @ddfreyne
+
+Importers
+---------
+
+**Status:** Rejected (deemed not useful enough to implement now)
+
+Importers from WordPress, Jekyll, … would be quite useful.
+
+~ @ddfreyne
