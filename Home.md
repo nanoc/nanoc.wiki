@@ -19,13 +19,19 @@ Releases
 Future goals
 ------------
 
-* The wishlist - a collection of ideas that you would like to see in nanoc at some point
-  * [[Wishlist]] - small ideas go here
-  * [[Wishlist Archive]] - for obsolete and resolved ideas
-  * [[Wishlist: Better Documentation]]
-  * [[Wishlist: GUI]]
-  * [[Wishlist: Improved dependency tracking]]
-  * [nanoc enhancement proposals](https://github.com/ddfreyne/neps) - old list of ideas
+See the [Trello board](https://trello.com/b/dlEWOOBW/nanoc-4-0), where ideas are gathered, selected, improved and implemented.
+
+Archived stuff:
+
+* [[Wishlist]] - moved to Trello
+* [[Wishlist Archive]] - stuff that was archived before the move to Trello
+* [nanoc enhancement proposals](https://github.com/ddfreyne/neps) - old list of ideas
+
+Stuff that will be archived soon:
+
+* [[Wishlist: Better Documentation]]
+* [[Wishlist: GUI]]
+* [[Wishlist: Improved dependency tracking]]
 
 Tips & Tricks
 -------------
