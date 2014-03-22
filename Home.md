@@ -21,21 +21,15 @@ Future goals
 
 See the [Trello board](https://trello.com/b/dlEWOOBW/nanoc-4-0), where ideas are gathered, selected, improved and implemented.
 
-Archived stuff:
+Brainstorming:
 
-* [[Wishlist]] - moved to Trello
-* [[Wishlist Archive]] - stuff that was archived before the move to Trello
-* [nanoc enhancement proposals](https://github.com/ddfreyne/neps) - old list of ideas
-* [[Wishlist: Better Documentation]]
-
-Stuff that will be archived soon:
-
+* [[Brainstorming: GUI for nanoc]]
 * [[Wishlist: Improved dependency tracking]]
 
 Tips & Tricks
 -------------
 
-It’s been a bit lonely in here… so feel free to share your tips!
+Share your tips!
 
 * [[Extending the Atom Feed with tags and a PubSubHubbub link]]
 * [Automatically adding width= and height= to images for faster page loading/rendering](https://gist.github.com/2941419)
