@@ -17,52 +17,6 @@ end
 
 ~ @coderanger
 
-Amend site configuration via command line
-----------------------------------------
-
-It would be quite useful to be able to amend the site's configuration (`@config`) with a command line option. It should be global like `--debug` or `--warn` thus affecting every nanoc command. The option's value should probably use YAML too.
-
-One use case for this would be compiling a site for different targets like development and production. JS and CSS minification (maybe even image optimization) would only be run when `@config[:target] == 'production'`. So instead of having to edit `config.yaml` every time you change targets you could just run your nanoc command with the appropriate option:
-
-    # Compile the site using a production setup
-    nanoc compile --config="target: production"
-
-~ _raphinesse_
-
-Having separate environments would indeed be useful. I don't think that passing commandline configuration options is useful in general; I'd stick to environments.
-
-Supporting multiple environments would require separate `tmp/` directories for each environment, because the `tmp/` directory contains caches that may no longer be valid.
-
-Environments could also be useful for the `deploy` command: when deploying with target `production`, it could recompile the site for production and then upload, so that you don’t accidentally upload a staging version (with different URLs to the assets server for example).
-
-~ @ddfreyne
-
----------------------------
-
-```
-bundle exec jekyll build --config _config.yml,_config_production.yml,_config_whatever.yml
-```
-
-Support multi envs by providing multiple yaml files. I think the code above explains.
-
-btw, I think you should deprecate `deploy` subcommand just like `create-item` & `watch`, they are too fancy and non-core.
-
-~ @clc3123
-
-Wordpress data source
----------------------
-
-Probably hard to accomplish, but here we go anyway: write a data source that reads Wordpress items and layouts so that a Wordpress site can be compiled with nanoc. This would require some way of executing PHP code in Ruby, perhaps using [Phuby](https://github.com/tenderlove/phuby).
-
-~ @ddfreyne
-
-Importers
----------
-
-Importers from WordPress, Jekyll, … would be quite useful.
-
-~ @ddfreyne
-
 Miscellaneous ideas
 -------------------
 
