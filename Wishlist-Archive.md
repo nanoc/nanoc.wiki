@@ -141,3 +141,80 @@ Make compile the default command
 **Status**: Resolved
 
 Makes it slightly easier to compile. ~ _ddfreyne_, _VitamineD_
+
+Convenience helpers for default route idioms
+--------------------------------------------
+
+**Status**: Resolved (nanoc 4.0)
+
+Often, routes just set the extension based on the kind of item :
+
+```ruby
+route '/stylesheets/*/' do
+  item.identifier.chop + '.css'
+end
+```
+
+I suppose there are a few other cases like that, but here a quick extension: 'css' rather than chopping and appending to the identifier explicitly would be quite nice.
+
+~ _cDlm_
+
+The routing rules could indeed use some cleanup. Do you mean something along the lines of
+
+```ruby
+route '/stylesheets/*/' do
+  extension 'css'
+  in_directory false
+end
+
+route '*' do
+  extension 'html'
+  in_directory true
+end
+```
+The former would cause the file extension to be “css” and it would also prevent a directory from being generated (so no /style/index.css but just /style.css). The latter would set the extension to “html” and the compiled files would be put in a separate directory (so /about/index.html instead of /about.html). What do you think?
+
+~ _Denis Defreyne_
+
+By the way, you can also use item[:extension] to get the extension of the original item. The following rule would be more general:
+
+```ruby
+route '/stylesheets/*/' do
+  item.identifier.chop + item[:extension]
+end
+```
+
+~ _Denis Defreyne_
+
+Yes indeed. In fact I have this in default.rb:
+
+```ruby
+# Route by setting the extension
+def extension(ext=nil)
+  e = ext || item[:extension] || ''
+  e = ".#{e}" unless e.empty?
+  id = item.identifier.chop
+  id = "/index" if id.empty?
+  id + e
+end
+```
+
+My point is rather to provide a convenient method to do that out of the box and make routing rules more abstract and readable.
+
+~ _cDlm_
+
+With merged compilation and routing rules (which will arrive in a future version some time), this probably needs to look like this:
+
+```ruby
+compile '/foo/*/' do
+  # Write /foo/abc/ to /foo/abc.ext
+  write :in_directory => false
+end
+
+compile '/bar/*/' do
+  # Same as above
+  write item.identifier.chop + (item[:extension] ? '.' + item[:extension] : '')
+end
+```
+
+~ _Denis Defreyne_
