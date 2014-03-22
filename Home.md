@@ -26,11 +26,10 @@ Archived stuff:
 * [[Wishlist]] - moved to Trello
 * [[Wishlist Archive]] - stuff that was archived before the move to Trello
 * [nanoc enhancement proposals](https://github.com/ddfreyne/neps) - old list of ideas
+* [[Wishlist: Better Documentation]]
 
 Stuff that will be archived soon:
 
-* [[Wishlist: Better Documentation]]
-* [[Wishlist: GUI]]
 * [[Wishlist: Improved dependency tracking]]
 
 Tips & Tricks
