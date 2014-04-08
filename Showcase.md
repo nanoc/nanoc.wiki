@@ -51,7 +51,7 @@ This is a list of web sites powered by nanoc.
 * [Onchange Ecological Furniture](http://www.onchange.eu/)
 * [OpenSUSE conference](http://conference.opensuse.org)
 * [PEMPEK.NET](http://pempek.net/)
-* [Perpetual Beta](http://darkblue.sdf.org/)
+* [Perpetual &beta;eta](http://darkblue.sdf.org/)
 * [PointlessOne](http://pointlessone.org/)
 * [Psychiatric Report Service](http://www.psychiatricreportservice.com)
 * [Random Stuff that Matters](http://reganmian.net/blog) (source available [on Github](https://github.com/houshuang/blog))
