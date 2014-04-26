@@ -27,4 +27,5 @@ See Also
 * [nanoc + Compass integration](https://github.com/chriseppstein/compass/wiki/nanoc-integration)
 * [nanoc + LESS bootstrap](http://geerttheys.com/ruby/2014/04/02/Howto-use-LESS-Bootstrap-with-nanoc.html)
 * [nanoc Starter Project](https://github.com/msutherl/nanoc_starter)
+* [nanoc-skeleton](https://github.com/alessandro1997/nanoc-skeleton) (Compass, Bootstrap SASS, Bootstrap's Javascript and guard-nanoc)
 * [The archived old wiki](http://nanoc.stoneship.org/wiki-old/) (likely contains nothing relevant anymore)
