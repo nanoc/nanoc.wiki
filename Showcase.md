@@ -9,6 +9,7 @@ This is a list of web sites powered by nanoc.
 * [CLUSTERfoo.com](http://clusterfoo.com) (Source available [on Github](http://github.com/CLUSTERfoo/clusterfoo-dot-com))
 * [CococoCamp](http://cocococamp.com/) (source available [on GitHub](https://github.com/stormz/cocococamp))
 * [code.gotgastro.com](http://code.gotgastro.com)
+* [Counselling Melton Mowbray](http://counsellingmeltonmowbray.co.uk/)
 * [Dataserve](http://www.dataserve.com.au/)
 * [Damien Pollet](http://people.untyped.org/damien.pollet) (source available [on GitHub](https://github.com/cdlm/website-nanoc))
 * [Daniel's XL Toolbox](http://xltoolbox.sf.net)
