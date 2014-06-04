@@ -30,7 +30,7 @@ The [source](http://nanoc.stoneship.org/hg/sites-stoneship/) for [Stoneship](htt
 
 ### ithaca.arpinum.org (personal blog)
 
-[Site](http://ithaca.arpinum.org) and [source on Github](https://github.com/telemachus/ithaca)
+[Site](http://ithaca.arpinum.org) and [source on Bitbucket](https://bitbucket.org/telemachus/ithaca)
 
 ### GitHub developer resources
 
