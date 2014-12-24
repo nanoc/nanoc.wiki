@@ -6,7 +6,12 @@ Welcome to the nanoc wiki! You're encouraged to contribute—simply start writin
 Ideas & Future goals
 --------------------
 
-See the [Trello board](https://trello.com/b/dlEWOOBW/nanoc-4-0), where ideas are gathered, selected, improved and implemented.
+There are two Trello boards where we collect ideas:
+
+* The [general nanoc Trello board](https://trello.com/b/qltxY5Cb/nanoc)
+* The [nanoc 4.0 Trello board](https://trello.com/b/dlEWOOBW/nanoc-4-0)
+
+If you have ideas for features or enhancements, we recommend proposing them on the [nanoc mailing list](https://groups.google.com/forum/#!topic/nanoc) first.
 
 Tips & Tricks
 -------------
