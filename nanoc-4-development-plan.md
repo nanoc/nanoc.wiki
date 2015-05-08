@@ -4,6 +4,7 @@
 2. Mark non-essential parts of the API as private
 3. Create view classes
 4. Move internals into `Nanoc::Int`
+5. Create `Nanoc::Identifier` class
 
 # Remaining
 
