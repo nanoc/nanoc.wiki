@@ -16,6 +16,7 @@ Pending:
 
 - Have public `Nanoc::Error` class from which internal errors inherit
 - Mangle `Nanoc::Extra::TimeExtensions` names
+- Document new classes/methods
 
 ## After
 
