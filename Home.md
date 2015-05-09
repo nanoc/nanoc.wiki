@@ -3,8 +3,10 @@ Welcome to the nanoc wiki! You're encouraged to contribute—simply start writin
 * [[Showcase]] - a list of sites built with nanoc
 * [[Samples]] - open-source nanoc sites that can act as a source of inspiration
 
-Ideas & Future goals
---------------------
+Roadmap
+-------
+
+Look at the [[nanoc 4 development plan]] for updates on how nanoc 4 is developed.
 
 There are two Trello boards where we collect ideas:
 
