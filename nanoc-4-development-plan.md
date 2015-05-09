@@ -6,7 +6,12 @@
 4. **[done]** Move internals into `Nanoc::Int`, and prefix monkeypatched methods with `__nanoc_`.
 5. **[done]** Create `Nanoc::Identifier` class
 6. **[done]** Allow data sources to create items without instantiating `Nanoc::Int::*`.
-7. **[wip]** Allow preprocessor to modify data
+7. **[done]** Allow preprocessor to modify data
+8. **[wip]** Have public `Nanoc::Error` class from which internal errors inherit
+
+Questions:
+
+* Should the nanoc binary set the default encoding to UTF-8? Would it be a good citizen if it did? (I’m assuming this is not OK for libraries, but for applications it is.)
 
 # Announcement e-mail
 
