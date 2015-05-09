@@ -11,10 +11,10 @@ Done:
 - Create `Nanoc::Identifier` class
 - Allow data sources to create items without instantiating `Nanoc::Int::*`.
 - Allow preprocessor to modify data
+- Have public `Nanoc::Error` class from which internal errors inherit
 
 Pending:
 
-- Have public `Nanoc::Error` class from which internal errors inherit
 - Mangle `Nanoc::Extra::TimeExtensions` names
 - Document new classes/methods
 
