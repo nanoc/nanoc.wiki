@@ -1,13 +1,18 @@
 # Steps
 
-1. **[done]** Remove deprecated code
-2. **[done]** Mark non-essential parts of the API as private
-3. **[done]** Create view classes
-4. **[done]** Move internals into `Nanoc::Int`, and prefix monkeypatched
-5. **[done]** Create `Nanoc::Identifier` class
-6. **[done]** Allow data sources to create items without instantiating `Nanoc::Int::*`.
-7. **[done]** Allow preprocessor to modify data
-8. **[wip]** Have public `Nanoc::Error` class from which internal errors inherit
+Done:
+
+- Remove deprecated code
+- Mark non-essential parts of the API as private
+- Create view classes
+- Move internals into `Nanoc::Int`, and prefix monkeypatched
+- Create `Nanoc::Identifier` class
+- Allow data sources to create items without instantiating `Nanoc::Int::*`.
+- Allow preprocessor to modify data
+
+Pending:
+
+- Have public `Nanoc::Error` class from which internal errors inherit
 
 Questions:
 
