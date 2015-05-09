@@ -1,5 +1,7 @@
 # Steps
 
+## Necessary for 4.0.0a1
+
 Done:
 
 - Remove deprecated code
@@ -13,6 +15,8 @@ Done:
 Pending:
 
 - Have public `Nanoc::Error` class from which internal errors inherit
+
+## After
 
 Questions:
 
