@@ -18,7 +18,11 @@ Pending:
 
 - Document new classes/methods
 
-## After
+## Before 4.0.0 final
+
+Pending
+
+- Ensure old-style identifiers and new-style identifiers (with and without trailing slash) can coexist.
 
 Questions:
 
