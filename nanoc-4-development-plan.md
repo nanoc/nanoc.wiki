@@ -14,15 +14,17 @@ Done:
 - Have public `Nanoc::Error` class from which internal errors inherit
 - Mangle `Nanoc::Extra::TimeExtensions` names
 
-Pending:
-
-- Document new classes/methods
-
 ## Before 4.0.0 final
 
-Pending
+Done:
 
-- Ensure old-style identifiers and new-style identifiers (with and without trailing slash) can coexist.
+- Support glob patterns
+
+Pending:
+
+- Support new-style identifiers
+- Document new classes/methods
+- Use glob patterns and new-style identifiers by default
 
 Questions:
 
