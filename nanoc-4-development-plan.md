@@ -1,6 +1,8 @@
-# Steps
+# Roadmap
 
-## Necessary for 4.0.0a1
+This gives a rough overview of the nanoc pre-releases leading up to nanoc 4.0.
+
+## 4.0.0a1
 
 Done:
 
@@ -14,7 +16,7 @@ Done:
 - Have public `Nanoc::Error` class from which internal errors inherit
 - Mangle `Nanoc::Extra::TimeExtensions` names
 
-## Before 4.0.0 final
+## 4.0.0a2
 
 Done:
 
