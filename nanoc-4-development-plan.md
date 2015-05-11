@@ -23,9 +23,6 @@ Done:
 - Support glob patterns
 - Use glob patterns and new-style identifiers by default
 - Support new-style identifiers
-
-Pending:
-
 - Add convenience methods (#570, #571)
 
 ## Before 4.0.0 final
