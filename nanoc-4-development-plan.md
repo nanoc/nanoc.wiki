@@ -34,6 +34,7 @@ Pending:
 Pending:
 
 - Add more identifier convenience methods (`#in_dir`, `#without_ext`, …)
+- Allow `item.identifier =~ "/stuff.*"`
 - Document new classes/methods
 - Limit API during preprocessing (#571)
 - Remove private methods on views
