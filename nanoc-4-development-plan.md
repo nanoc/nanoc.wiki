@@ -42,6 +42,10 @@ Questions:
 
 * What should the naming of the identifier and pattern syntax be like? Currently, it is `identifier_style` (`full` or `stripped`) and `pattern_syntax` (`glob` or nil). Syntax vs. style is confusing.
 
+* Does it make sense to wrap Array and Hash obtained from attributes with functionality for supporting indifferent (symbol/string) access? This can probably wait for later.
+
+* Does it make to make representation names strings instead of symbols? Symbols don’t make that much sense to me. Changing them in a way that doesn’t strangely break existing code might be difficult though.
+
 # Announcement e-mail
 
 On May 6th, 2015, I sent [this](https://groups.google.com/forum/#!topic/nanoc/H0qS6mis6kw):
