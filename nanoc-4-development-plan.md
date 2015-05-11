@@ -25,6 +25,10 @@ Done:
 - Support new-style identifiers
 - Add convenience methods (#570, #571)
 
+Pending:
+
+- Fix any issues encountered on the nanoc web site
+
 ## Before 4.0.0 final
 
 Pending:
