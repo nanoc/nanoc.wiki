@@ -21,16 +21,18 @@ Done:
 Done:
 
 - Support glob patterns
+- Use glob patterns and new-style identifiers by default
+- Support new-style identifiers
 
 Pending:
 
-- Support new-style identifiers
 - Document new classes/methods
-- Use glob patterns and new-style identifiers by default
 
 Questions:
 
 * Should the nanoc binary set the default encoding to UTF-8? Would it be a good citizen if it did? (I’m assuming this is not OK for libraries, but for applications it is.)
+
+* What should the naming of the identifier and pattern syntax be like? Currently, it is `identifier_style` (`full` or `stripped`) and `pattern_syntax` (`glob` or nil). Syntax vs. style is confusing.
 
 # Announcement e-mail
 
