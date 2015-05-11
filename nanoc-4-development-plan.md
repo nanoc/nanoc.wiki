@@ -26,13 +26,14 @@ Done:
 
 Pending:
 
-- Add convenience methods
+- Add convenience methods (#570, #571)
 
 ## Before 4.0.0 final
 
 Pending:
 
 - Document new classes/methods
+- Limit API during preprocessing (#571)
 - Go through the API and make sure no return values expose internal objects. For instance, `items.create` unintentionally exposes `Nanoc::Int::Item`.
 
 Questions:
