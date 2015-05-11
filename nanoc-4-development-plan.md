@@ -34,6 +34,7 @@ Pending:
 
 - Document new classes/methods
 - Limit API during preprocessing (#571)
+- Remove private methods on views
 - Go through the API and make sure no return values expose internal objects. For instance, `items.create` unintentionally exposes `Nanoc::Int::Item`.
 
 Questions:
