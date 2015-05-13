@@ -26,18 +26,25 @@ Done:
 - Add convenience methods (#570, #571)
 - Fix any issues encountered on the nanoc web site
 
+## 4.0.0something
+
+Done:
+
+- Add more identifier convenience methods (`#without_ext`)
+- Allow `item.identifier =~ "/stuff.*"`
+
 ## Before 4.0.0 final
 
 Pending:
 
-- Add more identifier convenience methods (`#in_dir`, `#without_ext`, …)
-- Allow `item.identifier =~ "/stuff.*"`
 - Document new classes/methods
 - Limit API during preprocessing (#571)
 - Remove private methods on views
 - Go through the API and make sure no return values expose internal objects. For instance, `items.create` unintentionally exposes `Nanoc::Int::Item`.
 
 Questions:
+
+* Does `ItemCollectionView#[]` make sense? Should it instead expose `#find` and `#find_all`? `#select`? `#all`? …
 
 * Should the nanoc binary set the default encoding to UTF-8? Would it be a good citizen if it did? (I’m assuming this is not OK for libraries, but for applications it is.)
 
