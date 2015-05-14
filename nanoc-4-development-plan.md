@@ -32,15 +32,16 @@ Done:
 
 - Add more identifier convenience methods (`#without_ext`)
 - Allow `item.identifier =~ "/stuff.*"`
+- Allow finding layouts by glob
 - Remove private methods on views
+- Document new classes/methods
+- Go through the API and make sure no return values expose internal objects. For instance, `items.create` unintentionally exposes `Nanoc::Int::Item`.
 
 ## Before 4.0.0 final
 
 Pending:
 
-- Document new classes/methods
 - Limit API during preprocessing (#571)
-- Go through the API and make sure no return values expose internal objects. For instance, `items.create` unintentionally exposes `Nanoc::Int::Item`.
 
 Ideas:
 
