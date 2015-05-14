@@ -42,6 +42,11 @@ Pending:
 - Remove private methods on views
 - Go through the API and make sure no return values expose internal objects. For instance, `items.create` unintentionally exposes `Nanoc::Int::Item`.
 
+Ideas:
+
+- `ItemRepCollection#[]` to access item reps by name
+- `Nanoc.compile` convenience method (because Site is private now)
+
 Questions:
 
 * Does `ItemCollectionView#[]` make sense? Should it instead expose `#find` and `#find_all`? `#select`? `#all`? …
