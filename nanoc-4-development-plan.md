@@ -60,4 +60,4 @@ Questions:
 
 * Does it make sense to wrap Array and Hash obtained from attributes with functionality for supporting indifferent (symbol/string) access? This can probably wait for later.
 
-* Does it make to make representation names strings instead of symbols? Symbols don’t make that much sense to me. Changing them in a way that doesn’t strangely break existing code might be difficult though.
+* Does it make sense to make representation names strings instead of symbols? Symbols don’t make that much sense to me. Changing them in a way that doesn’t strangely break existing code might be difficult though.
