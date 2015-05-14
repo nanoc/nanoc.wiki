@@ -26,12 +26,13 @@ Done:
 - Add convenience methods (#570, #571)
 - Fix any issues encountered on the nanoc web site
 
-## 4.0.0something
+## 4.0.0b1
 
 Done:
 
 - Add more identifier convenience methods (`#without_ext`)
 - Allow `item.identifier =~ "/stuff.*"`
+- Remove private methods on views
 
 ## Before 4.0.0 final
 
@@ -39,7 +40,6 @@ Pending:
 
 - Document new classes/methods
 - Limit API during preprocessing (#571)
-- Remove private methods on views
 - Go through the API and make sure no return values expose internal objects. For instance, `items.create` unintentionally exposes `Nanoc::Int::Item`.
 
 Ideas:
