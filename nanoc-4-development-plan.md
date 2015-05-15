@@ -49,6 +49,7 @@ Ideas:
 
 - `ItemRepCollection#[]` to access item reps by name
 - `Nanoc.compile` convenience method (because Site is private now)
+- `Nanoc::Identifier#===` so that it can be used with `Enumerable#grep` and in case comparisons
 
 Questions:
 
