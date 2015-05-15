@@ -52,7 +52,7 @@ This is a list of web sites powered by nanoc.
 * [Ole Begemann](http://oleb.net)
 * [Onchange Ecological Furniture](http://www.onchange.eu/)
 * [OpenSUSE conference](http://conference.opensuse.org)
-* [Olery Developer Porta](http://developer.olery.com/)
+* [Olery Developer Portal](http://developer.olery.com/)
 * [PEMPEK.NET](http://pempek.net/)
 * [Perpetual &beta;eta](http://darkblue.sdf.org/)
 * [Plan B Engineering](http://http://www.planb-tga.de/)
