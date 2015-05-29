@@ -79,6 +79,7 @@ This is a list of web sites powered by nanoc.
 * [Starry Hope](http://www.starryhope.com/) (source available [on GitHub](https://github.com/jimjimovich/starryhope-nanoc))
 * [Stoneship](http://stoneship.org/)
 * [Stormz's help](https://help.stormz.me/)
+* [The CWL Zone](http://www.thecwlzone.com) (source available [on GitHub](https://github.com/thecwlzone/thecwlzone-2.0)
 * [theLogbox.com](http://thelogbox.com)
 * [The Shaker](http://the-shaker.com/)
 * [tihana tamindžić](http://tihanatamindzic.com/) (source available [on GitHub](https://github.com/twin/tihana-tamindzic))
