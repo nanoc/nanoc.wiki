@@ -4,6 +4,10 @@ This gives a rough overview of the nanoc pre-releases leading up to nanoc 4.0.
 
 For context around the work for nanoc 4, see [this thread](https://groups.google.com/forum/#!topic/nanoc/H0qS6mis6kw).
 
+## 4.0.0 beta
+
+Fix bugs!
+
 ## 4.0.0a1 (released)
 
 Done:
@@ -47,18 +51,20 @@ Pending:
 
 Ideas:
 
-- `ItemRepCollection#[]` to access item reps by name
-- `Nanoc.compile` convenience method (because Site is private now)
+- `ItemRepCollection#[]` to access item reps by name **[DONE]**
+
+- `Nanoc.compile` convenience method (because Site is private now) **[REJECTED]** - Pointless without CLI integration, and I’d like to spend proper time (re)designing this API.
+
 - `Nanoc::Identifier#===` so that it can be used with `Enumerable#grep` and in case comparisons
 
 Questions:
 
-* Does `ItemCollectionView#[]` make sense? Should it instead expose `#find` and `#find_all`? `#select`? `#all`? …
+* Does `ItemCollectionView#[]` make sense? Should it instead expose `#find` and `#find_all`? `#select`? `#all`? … **[IMPLEMENTED]**
 
-* Should the nanoc binary set the default encoding to UTF-8? Would it be a good citizen if it did? (I’m assuming this is not OK for libraries, but for applications it is.)
+* Should the nanoc binary set the default encoding to UTF-8? Would it be a good citizen if it did? (I’m assuming this is not OK for libraries, but for applications it is.) **[REJECTED]** - default in new sites is UTF-8 though.
 
-* What should the naming of the identifier and pattern syntax be like? Currently, it is `identifier_style` (`full` or `stripped`) and `pattern_syntax` (`glob` or nil). Syntax vs. style is confusing.
+* What should the naming of the identifier and pattern syntax be like? Currently, it is `identifier_style` (`full` or `stripped`) and `pattern_syntax` (`glob` or nil). Syntax vs. style is confusing. **[DONE]** - `string_pattern_type` and `identifier_type`
 
-* Does it make sense to wrap Array and Hash obtained from attributes with functionality for supporting indifferent (symbol/string) access? This can probably wait for later.
+* Does it make sense to wrap Array and Hash obtained from attributes with functionality for supporting indifferent (symbol/string) access? This can probably wait for later. - **[PENDING]** - Trouble getting Mustache to behave properly
 
-* Does it make sense to make representation names strings instead of symbols? Symbols don’t make that much sense to me. Changing them in a way that doesn’t strangely break existing code might be difficult though.
+* Does it make sense to make representation names strings instead of symbols? Symbols don’t make that much sense to me. Changing them in a way that doesn’t strangely break existing code might be difficult though. **[PENDING]** - Maybe later; low prio.
