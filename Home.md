@@ -8,10 +8,7 @@ Roadmap
 
 Look at the [[nanoc 4 development plan]] for updates on how nanoc 4 is developed.
 
-There are two Trello boards where we collect ideas:
-
-* The [general nanoc Trello board](https://trello.com/b/qltxY5Cb/nanoc)
-* ~~The [nanoc 4.0 Trello board](https://trello.com/b/dlEWOOBW/nanoc-4-0)~~ **Obsolete: nanoc 4 development has taken a different path (see above for details)**
+The [nanoc Trello board](https://trello.com/b/qltxY5Cb/nanoc) is used to collect ideas.
 
 If you have ideas for features or enhancements, we recommend proposing them on the [nanoc mailing list](https://groups.google.com/forum/#!topic/nanoc) first.
 
