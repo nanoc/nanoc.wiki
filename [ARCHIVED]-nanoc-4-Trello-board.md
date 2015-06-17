@@ -1,12 +1,12 @@
 # Pluggable colorisers
 
-**List:** Ideas
+**Status:** Ideas
 
 **Labels:** Changed in nanoc 4.0
 
 # Selective helpers
 
-**List:** Ideas
+**Status:** Ideas
 
 Being able to define what helpers you exactly need could be useful for optimising. This way, a changed helper would only impact items that use this helper.
 
@@ -40,7 +40,7 @@ helper(:link_to).link_to('Homepage!', @item['/'])
 
 # Efficient outdatedness checking
 
-**List:** Ideas
+**Status:** Ideas
 
 The outdatedness checker evaluates every single item and layout to determine whether it is outdated or not.
 
@@ -80,7 +80,7 @@ It may also be possible to delay the dependency analysis until after all directl
 
 # Streaming data sources
 
-**List:** Ideas
+**Status:** Ideas
 
 **Labels:** Changed in nanoc 4.0
 
@@ -94,7 +94,7 @@ Since this approach would potentially use significantly more I/O, there would ne
 
 # Intelligent item queries
 
-**List:** Ideas
+**Status:** Ideas
 
 **Labels:** New in nanoc 4.0
 
@@ -112,7 +112,7 @@ Queries such as these can be stored and reasoned about. When a new item is added
 
 # Explicit globals YAML file
 
-**List:** Ideas
+**Status:** Ideas
 
 **Labels:** Changed in nanoc 4.0
 
@@ -120,15 +120,46 @@ Instead of using the site configuration file for both configuration *and* site g
 
 This will probably be necessary in combination with a pure Ruby configuration file.
 
+Comments:
+
+Justin Hileman (bobthecow) on 2013-04-11 22:35:05 UTC:
+
+> In a similar vein, I've been thinking about ENV stuff. I currently store API keys and such in the ENV so that I don't have to commit them to version control, and so that I can compile a couple of different ways without changing my config file. It would be nice for there to be a good way to do that :)
+
 # Support for metadata in JSON or TOML
 
-**List:** Ideas
+**Status:** Ideas
 
 **Labels:** New in nanoc 4.0
 
+Comments:
+
+Justin Hileman (bobthecow) on 2013-04-11 22:27:36 UTC:
+
+> We already support JSON metadata (in frontmatter, not in standalone files) ... I'm happy to extend that support for `foo.md.json` in addition to `foo.md.yaml`. I'm not sure adding another flavor of metadata besides YAML and JSON would be worth the added complexity and support headaches.
+
+Denis Defreyne (denisdefreyne) on 2013-04-12 06:22:26 UTC:
+
+> If the meta filename includes the entire content filename, it would be fairly easy to detect the format of the meta filename, and use it to look up the right parser. If we do it that way, it should be easy to add other parsers.
+> 
+> Support for different parsers in frontmatter could be done by explicitly giving the language:
+> 
+> --- json
+> { "people": ["bob", "alice"] }
+> 
+> -- ini
+> [nanoc]
+> version = 4
+> 
+> etc. I’m not serious about including an INI parser by default though. ;)
+
+Justin Hileman (bobthecow) on 2013-04-13 00:56:58 UTC:
+
+> But YAML is a strict superset of JSON. If you put *either* JSON or YAML in your frontmatter it'll parse properly. Between those two, I think we've got everything covered.
+
 # Allow generating assets during compilation
 
-**List:** Ideas
+**Status:** Ideas
 
 **Labels:** New in nanoc 4.0
 
@@ -136,7 +167,7 @@ This could be useful when compiling LaTeX to HTML, where formulas are converted 
 
 # Filters that take both text and binary input
 
-**List:** Ideas
+**Status:** Ideas
 
 **Labels:** Changed in nanoc 4.0
 
@@ -144,13 +175,25 @@ See original discussion at https://github.com/nanoc/nanoc/issues/263.
 
 # Symlinks in input should be symlinks in output too
 
-**List:** Ideas
+**Status:** Ideas
 
-**Labels:** Changed in nanoc 4.0,Problematic
+**Labels:** Changed in nanoc 4.0, Problematic
+
+Comments:
+
+Denis Defreyne (denisdefreyne) on 2013-05-01 10:37:27 UTC:
+
+> I am not sure whether there is a valid use case for this. Maybe this one should be skipped.
+
+Justin Hileman (bobthecow) on 2013-08-11 21:29:33 UTC:
+
+> I feel like symlinks in input should *not* be symlinks in output. That feels contrary to the way symlinks ought to work :)
+> 
+> Mebbe we could provide a symlink method for the Rules DSL for letting people define things that should be symlinked? That might work...
 
 # Parse Rules file to find out patterns matching items that need recompiling
 
-**List:** Ideas
+**Status:** Ideas
 
 **Labels:** Changed in nanoc 4.0
 
@@ -160,13 +203,13 @@ This would also eliminate the need for recorder proxies.
 
 # External stores
 
-**List:** Ideas
+**Status:** Ideas
 
 Data that is generally stored in-memory should be storable elsewhere, to decrease memory pressure on Ruby.
 
 # DSL for generating items
 
-**List:** Ideas
+**Status:** Ideas
 
 ```ruby
 merge '/assets/style/*.sass' do
@@ -225,7 +268,7 @@ The 'archive' layout would, in this case, not use <%= yield %> but rather serve 
 
 # True incremental compilation
 
-**List:** Ideas
+**Status:** Ideas
 
 
 Currently, when nanoc is interrupted during the compilation process, restarting nanoc will recompile the site as if the previous compilation run did not happen. True incremental compilation (TIC) means continuing where nanoc left off in the previous run.
@@ -244,37 +287,37 @@ An item should be recompiled if the entire record is different.
 
 # Multiple content parts
 
-**List:** Ideas
+**Status:** Ideas
 
 The capturing helper currently generates (or captures) content into separate buffers. This goes against the established nanoc workflow and requires ugly workarounds. It may be nice to have the concept of separate buffers in nanoc core.
 
 # Extract output diff generator
 
-**List:** Ideas
+**Status:** Ideas
 
 The output diff generator does not belong in `cli`. Maybe as a separate plugin? Could this be part of core?
 
 # Querying data sources for changed items
 
-**List:** Ideas
+**Status:** Ideas
 
 It should be possible to ask a data source for all items that were changed since the last time the site was compiled. This would make it a lot quicker to incrementally build sites.
 
 # Parallel compilation
 
-**List:** Ideas
+**Status:** Ideas
 
 nanoc needs a scheduler that can compile items in parallel.
 
 # Deploy to multiple destinations
 
-**List:** Ideas
+**Status:** Ideas
 
 The deployers are useful, but sometimes one part of the site is deployed to one location (e.g. the site itself) while another part is deployed elsewhere (e.g. assets). Ideally, nanoc’s deployers should be able to cope with that.
 
 # Amend config on CLI
 
-**List:** Ideas
+**Status:** Ideas
 
 Amend site configuration via command line
 ----------------------------------------
@@ -310,7 +353,7 @@ btw, I think you should deprecate `deploy` subcommand just like `create-item` & 
 
 # Custom content kinds
 
-**List:** Ideas
+**Status:** Ideas
 
 nanoc currently has two kinds of content: text and binary. Having more kinds of content would be beneficial for correctness and for speed. For example:
 
@@ -322,7 +365,7 @@ nanoc currently has two kinds of content: text and binary. Having more kinds of 
 
 # Filtering parts of items
 
-**List:** Ideas
+**Status:** Ideas
 
 
 The `colorize_syntax` filter is awkward. It should be possible to express the individual colorizers as filters, so that we end up with filters like `:pygments`, `:pygmentize`, … etc.
@@ -346,7 +389,7 @@ end
 
 # Flexible data source config
 
-**List:** Ideas
+**Status:** Ideas
 
 ```ruby
 source :items,   :from => :filesystem, :path => '/content/**/*', :strip => /^content\//
@@ -357,19 +400,19 @@ This could entirely replace the data source configuration, and make the data sou
 
 # Check whether output paths are unique
 
-**List:** Ideas
+**Status:** Ideas
 
 Output paths should be unique, but nanoc currently does not enforce it. It would be nice if nanoc did.
 
 # Overrideable/extendable helpers
 
-**List:** Ideas
+**Status:** Ideas
 
 Helpers provide useful basic functionality, but they are intended to be a starting point for other, more sophisticated helpers. Allowing others to reuse the basic helpers and extend them would be useful. A standard way of extending existing functionality is subclassing, but this would require helpers to be classes.
 
 # Data objects
 
-**List:** Ideas
+**Status:** Ideas
 
 
 All content data in nanoc need to be items. Data that is not part of items cannot be used by the dependency tracker.
@@ -386,7 +429,7 @@ It may be worth introducing the concept of “data objects”, which would allow
 
 # DRYly described config file
 
-**List:** Ideas
+**Status:** Ideas
 
 The site configuration is described in both `Nanoc::Site` and the `create-site` command. There should be only one place where the site configuration is described.
 
@@ -404,7 +447,7 @@ There should be a way to describe the site configuration options, the default va
 
 # Check severity
 
-**List:** Ideas
+**Status:** Ideas
 
 I have some checks that fail on some files, but they're not a big enough deal to keep me from deploying. I would like to be able to mark some deploy checks as :warning to prevent them from killing the deploy.
 
@@ -414,7 +457,7 @@ I have some checks that fail on some files, but they're not a big enough deal to
 
 # Check for non-referenced files
 
-**List:** Ideas
+**Status:** Ideas
 
 It would be great to have a check that reports files that are not references anywhere within the site.
 
@@ -422,13 +465,13 @@ More detailed discussion: https://github.com/nanoc/nanoc/issues/227
 
 # Sass filter with access to content
 
-**List:** Ideas
+**Status:** Ideas
 
 Issue #254 describes a custom Sass filter that provides access to the assigns (items, site, layouts, config, …). It would be useful to have this in nanoc’s default Sass filter.
 
 # Cleaner #render method, #concat
 
-**List:** Ideas
+**Status:** Ideas
 
 `#concat` (inspired by the [ActionView method with the same name](http://api.rubyonrails.org/classes/ActionView/Helpers/TextHelper.html#method-i-concat)) concats text to the output stream (i.e. something like `def concat(s) ; _erbout << s ; end`).
 
@@ -436,7 +479,7 @@ As for rendering, nanoc should have one method to return the rendered string, an
 
 # `nanoc doc` command
 
-**List:** Ideas
+**Status:** Ideas
 
 **Labels:** New in nanoc 4.0
 
@@ -444,7 +487,7 @@ Include all documentation (= the web site + code documentation) into the nanoc e
 
 # Catch-all for representations
 
-**List:** Ideas
+**Status:** Ideas
 
 `route "...", :rep => "*"` would be really nice to clean things up. Or, in the full syntax discussed here it would be:
 
@@ -460,19 +503,19 @@ end
 
 # Make adding items not cause entire site to be recompiled
 
-**List:** Ideas
+**Status:** Ideas
 
 Adding dependencies from all items onto the new items is a correct solution, but not optimal. Perhaps only items that access @items should be considered relevant for this. ~ @ddfreyne
 
 # Command categories
 
-**List:** Ideas
+**Status:** Ideas
 
 A “core” category would include commands such as `create_site` and `compile`, while `validate_links` would be parts of an “extra” category.
 
 # Improved dependency tracking
 
-**List:** Ideas
+**Status:** Ideas
 
 nanoc’s dependency tracking mechanism is quite useful in keeping the compilation speed down in most cases. However, it fails in a few distinct cases.
 
@@ -488,7 +531,7 @@ This page tracks problems with the dependency generation in the current implemen
 
 # GUI
 
-**List:** Ideas
+**Status:** Ideas
 
 My intention is to build a graphical user interface for nanoc sooner or later. Time is too sparse for me to actively work on it, but that doesn’t prevent me from collecting ideas and brainstorming about the concept.
 
@@ -527,11 +570,11 @@ Some useful web-based editors:
 
 # Allow calling filtering helper with a string rather than a block
 
-**List:** Ideas
+**Status:** Ideas
 
 # Fine-grained dependency tracking
 
-**List:** Ideas
+**Status:** Ideas
 
 **Labels:** Changed in nanoc 4.0
 
@@ -545,7 +588,7 @@ Related:
 
 # Ruby configuration file
 
-**List:** Planned
+**Status:** Planned
 
 **Labels:** Changed in nanoc 4.0
 
@@ -555,9 +598,21 @@ It would probably look something like this: https://gist.github.com/bobthecow/74
 
 It would allow setting third-party authentication configuration via environment variables rather than hardcoding and committing them to revision control. It would allow appending to default (like text_extensions) rather than always with the copypasta. It would allow all sorts of awesome :)
 
+Comments:
+
+Bill Burton (bburton333) on 2013-11-17 02:45:34 UTC:
+
+> A lot of nanoc sites use compass. Right now, compass integration is rather inconvenient as the paths in config.rb have to be in sync with the compile and route in Rules. 
+> 
+> It would be even better if the config file was named something like config.rb that the compass command also recognizes by default.  This could enable strong integration between nanoc and compass which is not the case now.  
+> 
+> If the nanoc create-site command generated a correctly configured config.rb that worked with compass it would make things much easier for people.  As a compass config.rb does not actually depend on compass itself, having a config.rb does not make nanoc dependent on compass.
+> 
+> The end result would be that nanoc would use the config.rb and when running the compass command, it would recognize the settings it needed and make it easy to install compass plugins into a nanoc site.
+
 # Explicit lib/ directory structure
 
-**List:** Planned
+**Status:** Planned
 
 **Labels:** Changed in nanoc 4.0
 
@@ -583,45 +638,63 @@ compile '/' do
 end
 ```
 
+Comments:
+
+Justin Hileman (bobthecow) on 2014-03-23 14:53:10 UTC:
+
+> I don't know that I like requiring rules to define what helpers they're using. That adds more cognitive load than necessary when writing and reading rules. I'd rather have large sites recompile completely if anything in `helpers/` changed, personally.
+
 # Postprocess block
 
-**List:** Planned
+**Status:** Planned
 
 **Labels:** New in nanoc 4.0
 
 A postprocess block would be useful for triggering further actions, such as feeding a search index.
 
+Comments:
+
+Jean-Denis Vauguet (jeandenisvauguet) on 2014-03-22 16:45:12 UTC:
+
+> Postprocessing would be useful for triggering *external* processing of compiled data, such as feeding a database indexer (SolR, Elasticsearch, Indextank, whatever).
+
 # Configurable `tmp`, `Rules` and `Checks` paths
 
-**List:** Planned
+**Status:** Planned
 
 **Labels:** Changed in nanoc 4.0
 
 See original discussion at https://github.com/nanoc/nanoc/issues/259
 
+Comments:
+
+Justin Hileman (bobthecow) on 2014-03-23 14:51:27 UTC:
+
+> Along with this, maybe remove the automatic Rules/rules/Rules.rb/rules.rb check and just make users configure their filename if they want something besides Rules?
+
 # Extract filesystem data source
 
-**List:** Planned
+**Status:** Planned
 
 # Extract ERB filter
 
-**List:** Planned
+**Status:** Planned
 
 # Add Coveralls support to all repositories
 
-**List:** Planned
+**Status:** Planned
 
 # Add Code Climate support to all repositories
 
-**List:** Planned
+**Status:** Planned
 
 # Add Travis support to all repositories
 
-**List:** Planned
+**Status:** Planned
 
 # Extract plugins
 
-**List:** Doing
+**Status:** Doing
 
 **Labels:** Changed in nanoc 4.0
 
@@ -629,33 +702,49 @@ See original discussion at https://github.com/nanoc/nanoc/issues/259
 
 # Add CodeClimate to all repos
 
-**List:** Doing
+**Status:** Doing
 
 # Add Travis CI to all repos
 
-**List:** Doing
+**Status:** Doing
 
 # Extract deployers
 
-**List:** Done
+**Status:** Done
 
 # Split nanoc
 
-**List:** Done
+**Status:** Done
 
 **Labels:** Changed in nanoc 4.0
 
 See https://github.com/nanoc/nanoc/wiki/4.0-Development%3A-Subprojects
 
+Comments:
+
+Justin Hileman (bobthecow) on 2013-08-11 21:29:46 UTC:
+
+> :+1:
+
+Denis Defreyne (denisdefreyne) on 2013-09-28 15:33:16 UTC:
+
+> Checks are combined in a single repo. This will likely be split in different repos later (`nanoc-check-html` etc).
+
 # Always auto-prune
 
-**List:** Done
+**Status:** Done
 
 **Labels:** Changed in nanoc 4.0
 
+Comments:
+
+Justin Hileman (bobthecow) on 2013-04-11 22:33:35 UTC:
+
+> My concerns from before still stand.
+
 # Clean up content accessing methods
 
-**List:** Done
+**Status:** Done
 
 **Labels:** Changed in nanoc 4.0
 
@@ -665,7 +754,7 @@ Some of them are for binary items only, some for textual items only, some for bo
 
 # @items should not be an array
 
-**List:** Done
+**Status:** Done
 
 **Labels:** Changed in nanoc 4.0
 
@@ -673,7 +762,7 @@ It should be a collection, not an array.
 
 # Remove static data source
 
-**List:** Done
+**Status:** Done
 
 **Labels:** Removed from nanoc 3.x
 
@@ -681,13 +770,13 @@ The static data source will be redundant once identifiers act the same as filena
 
 # Remove watch command
 
-**List:** Done
+**Status:** Done
 
 **Labels:** Removed from nanoc 3.x
 
 # Meta filename should contain the entire content filename
 
-**List:** Done
+**Status:** Done
 
 **Labels:** Changed in nanoc 4.0
 
@@ -703,15 +792,21 @@ nanoc 4.x could require the meta filename to contain the entire filename, *not* 
 
 This would make the relationship between the items more clear.
 
+Comments:
+
+Justin Hileman (bobthecow) on 2013-04-11 22:25:16 UTC:
+
+> Yeah, I like this a lot.
+
 # Remove all deprecated code
 
-**List:** Done
+**Status:** Done
 
 **Labels:** Removed from nanoc 3.x
 
 # Remove create-item and create-layout
 
-**List:** Done
+**Status:** Done
 
 **Labels:** Removed from nanoc 3.x
 
@@ -719,21 +814,37 @@ These commands serve no real purpose, because creating items and layouts is triv
 
 # Remove autocompile command
 
-**List:** Done
+**Status:** Done
 
 **Labels:** Removed from nanoc 3.x
 
 # Remove Bundler support
 
-**List:** Done
+**Status:** Done
 
 **Labels:** Removed from nanoc 3.x
 
 Letting nanoc load Bundler can lead to annoying issues (such as other gems not being found). It may be better to recommend using `bundle exec nanoc` instead.
 
+Comments:
+
+Justin Hileman (bobthecow) on 2013-04-11 22:31:30 UTC:
+
+> Maybe as a concession we could do what Guard does, and detect when someone is inside a bundle but didn't run via bundle exec or binstubs or whatever:
+> 
+> 15:31:06 - INFO - Guard here! It looks like your project has a Gemfile, yet you are running
+> > [#] `guard` outside of Bundler. If this is your intent, feel free to ignore this
+> > [#] message. Otherwise, consider using `bundle exec guard` to ensure your
+> > [#] dependencies are loaded correctly.
+> > [#] (You can run `guard` with --no-bundler-warning to get rid of this message.)
+
+Denis Defreyne (denisdefreyne) on 2013-04-12 06:12:49 UTC:
+
+> That already happens: https://github.com/nanoc/nanoc/commit/24efb5f5ff492529bbe438f9b5b1c051ac8003e1 :)
+
 # Do not infer encoding from environment
 
-**List:** Done
+**Status:** Done
 
 **Labels:** Changed in nanoc 4.0
 
@@ -741,31 +852,73 @@ The input encoding should always be explicitly given, and not inferred from the 
 
 # Remove update command
 
-**List:** Done
+**Status:** Done
 
 **Labels:** Removed from nanoc 3.x
 
 # Keep only filesystem_unified data source
 
-**List:** Done
+**Status:** Done
 
 **Labels:** Removed from nanoc 3.x
 
+Comments:
+
+Justin Hileman (bobthecow) on 2013-04-11 22:32:58 UTC:
+
+> Change it to `filesystem` then? :)
+
+Justin Hileman (bobthecow) on 2013-04-11 23:05:00 UTC:
+
+> Ahh. You already did that. Awesome.
+
 # Remove Ruby 1.8.x support
 
-**List:** Done
+**Status:** Done
 
 **Labels:** Removed from nanoc 3.x
 
 # Globs in rules
 
-**List:** Done
+**Status:** Done
 
 **Labels:** Changed in nanoc 4.0
 
+Comments:
+
+Justin Hileman (bobthecow) on 2013-04-11 22:29:59 UTC:
+
+> Very yes.
+> 
+> I'd like to see identifiers change to actual filenames, in the process. The almost-map that currently exists mostly just confuses people. Treating them like filenames, with the obvious exception of metadata files, would play well with globbing.
+> 
+> My vote is for rules to accept both regexp and glob strings, and match against something like `/foo/bar.md` if the content file is `content/foo/bar.md`.
+
+Denis Defreyne (denisdefreyne) on 2013-04-12 06:19:37 UTC:
+
+> Yeah, I’m probably going for filenames everywhere. Doing so will need a few changes in different places:
+> 
+> * Finding items by identifiers (@items['/foo/']) no longer directly works, but it should be fairly easy to let it support globs there (e.g. @items['/foo.*']). That means it would return an array instead of a single element, though.
+> 
+> * Rules matching, obviously
+
+Justin Hileman (bobthecow) on 2013-04-13 00:53:16 UTC:
+
+> I'm not a huge fan of globs inside ['...']
+> 
+> I realize Dir does that, but it always kinda rubs be wrong :)
+
+Denis Defreyne (denisdefreyne) on 2013-04-14 08:46:57 UTC:
+
+> What do you suggest instead? @items.find('/foo.*')? That would override the existing #find method on Enumerable though.
+
+Stefan Bühler (stbuehler) on 2013-04-15 09:47:28 UTC:
+
+> #glob for finding all matching items, #find to find the first/shortest? match. #find can be overloaded, the Enumerable#find takes only a "ifnone" Proc parameter, not a string.
+
 # Merged compilation and routing rules
 
-**List:** Done
+**Status:** Done
 
 **Labels:** New in nanoc 4.0
 
@@ -773,7 +926,7 @@ See original description at https://github.com/nanoc/nanoc/issues/206
 
 # Do not use #inspect to serialize rules
 
-**List:** Done
+**Status:** Done
 
 **Labels:** Changed in nanoc 4.0
 
