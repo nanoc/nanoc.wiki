@@ -1,5 +1,6 @@
 This is a list of web sites powered by nanoc.
 
+* [Affordablehomeinnovations](http://www.affordablehomeinnovations.com/3d-wall-panels/)
 * [American Cynic](http://americancynic.net)
 * [asbradbury](http://asbradbury.org)
 * [BackgrounDRb](http://backgroundrb.rubyforge.org/)
