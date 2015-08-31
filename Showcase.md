@@ -92,5 +92,6 @@ This is a list of web sites powered by nanoc.
 * [W3CLove developer portal](http://developer.w3clove.com) (source available [on GitHub](https://github.com/jaimeiniesta/developer.w3clove.com))
 * [yorickpeterse.com](http://yorickpeterse.com)
 * [Zaiste!](http://www.zaiste.net/)
+* [ZEN and the Art](http://zenandtheart.net/)
 
 Feel free to add your own site to the list! Just keep the list sorted alphabetically.
