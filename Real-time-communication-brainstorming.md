@@ -41,5 +41,6 @@ Pro:
 
 Con:
 
+* Does not retain chat log for long
 * Need a system to register separately
 * Need to create an account
