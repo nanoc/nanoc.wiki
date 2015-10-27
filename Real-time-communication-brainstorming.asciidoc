@@ -10,7 +10,8 @@ Currently, we use IRC for real-time communication. Should we stick with it, or g
 [options="header",cols="3,1,1,1,3"]
 |===
 | Feature           | IRC | Slack   | Gitter | Notes
-| Requires account? | No  | Yes     | Yes    | Gitter: integrates with GitHub
+| Account optional? | Yes | No      | No     | Gitter: integrates with GitHub
+| Easy to register? | n/a | No      | Yes    | Slack: need something like `slackin`
 | Easy to use?      | No  | Yes     | Yes    |
 | Record chat?      | Yes | Partial | Yes    | IRC: via whitelogger
 | Always online?    | No  | Yes     | Yes    |
