@@ -15,5 +15,5 @@ Currently, we use IRC for real-time communication. Should we stick with it, or g
 | Easy to use?      | No  | Yes     | Yes    |
 | Record chat?      | Yes | Partial | Yes    | IRC: via whitelogger
 | Always online?    | No  | Yes     | Yes    |
-| Notifications?    | No  | Yes     | ?      |
+| Notifications?    | No  | Yes     | ?      | IRC: via https://www.irccloud.com/[IRCCloud], or http://wiki.znc.in/ZNC[ZNC] or a bot if you have a server
 |===
