@@ -23,9 +23,30 @@ Optional:
 * [ ] Create v3.nanoc.ws
 * [ ] Add outdatedness warning to v3.nanoc.ws
 
-## 4.0.0 beta and beyond
+## 4.0.0b2 and beyond
 
-Fix bugs!
+Fix more bugs!
+
+## 4.0.0b1 (released)
+
+Done:
+
+- Add more identifier convenience methods (`#without_ext`)
+- Allow `item.identifier =~ "/stuff.*"`
+- Allow finding layouts by glob
+- Remove private methods on views
+- Document new classes/methods
+- Go through the API and make sure no return values expose internal objects. For instance, `items.create` unintentionally exposes `Nanoc::Int::Item`.
+
+## 4.0.0a2 (released)
+
+Done:
+
+- Support glob patterns
+- Use glob patterns and new-style identifiers by default
+- Support new-style identifiers
+- Add convenience methods (#570, #571)
+- Fix any issues encountered on the nanoc web site
 
 ## 4.0.0a1 (released)
 
@@ -41,34 +62,9 @@ Done:
 - Have public `Nanoc::Error` class from which internal errors inherit
 - Mangle `Nanoc::Extra::TimeExtensions` names
 
-## 4.0.0a2 (released)
+## Miscellaneous
 
-Done:
-
-- Support glob patterns
-- Use glob patterns and new-style identifiers by default
-- Support new-style identifiers
-- Add convenience methods (#570, #571)
-- Fix any issues encountered on the nanoc web site
-
-## 4.0.0b1 (pending release)
-
-Done:
-
-- Add more identifier convenience methods (`#without_ext`)
-- Allow `item.identifier =~ "/stuff.*"`
-- Allow finding layouts by glob
-- Remove private methods on views
-- Document new classes/methods
-- Go through the API and make sure no return values expose internal objects. For instance, `items.create` unintentionally exposes `Nanoc::Int::Item`.
-
-## Before 4.0.0 final
-
-Pending:
-
-- Limit API during preprocessing (#571)
-
-Ideas:
+### Ideas
 
 - `ItemRepCollection#[]` to access item reps by name **[DONE]**
 
@@ -76,7 +72,7 @@ Ideas:
 
 - `Nanoc::Identifier#===` so that it can be used with `Enumerable#grep` and in case comparisons
 
-Questions:
+### Questions
 
 * Does `ItemCollectionView#[]` make sense? Should it instead expose `#find` and `#find_all`? `#select`? `#all`? … **[IMPLEMENTED]**
 
