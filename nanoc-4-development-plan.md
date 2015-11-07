@@ -9,7 +9,7 @@ For context around the work for nanoc 4, see [this thread](https://groups.google
 Required:
 
 * [x] Release updated plugins that depend on Nanoc 4 rather than 3
-  * [ ] `guard-nanoc`
+  * [x] `guard-nanoc`
   * [x] `nanoc-asciidoctor`
   * [x] `nanoc-external`
   * [ ] `nanoc-git` — need to get hold of nanoc-git permissions first
