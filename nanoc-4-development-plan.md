@@ -11,7 +11,7 @@ Required:
 * [ ] Redirect v4.nanoc.ws to nanoc.ws
   * [ ] Set up redirects from old to new URL structure
 * [ ] Release Nanoc 4 (same “Releasing Nanoc” steps as before)
-* [ ] Release updated plugins that depend on Nanoc 4 rather than 3
+* [x] Release updated plugins that depend on Nanoc 4 rather than 3
   * [x] `nanoc-asciidoctor`
   * [x] `nanoc-external`
   * [ ] `nanoc-git` — need to get hold of nanoc-git permissions first
