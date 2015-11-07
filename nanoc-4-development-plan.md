@@ -16,10 +16,10 @@ Required:
   * [x] `nanoc-lftp`
   * [x] `nanoc-typohero`
   * [x] `nanoc-erector` — never released
-* [ ] Release Nanoc 4 (same “Releasing Nanoc” steps as before)
-* [ ] Redirect v4.nanoc.ws to nanoc.ws
+* [x] Release Nanoc 4 (same “Releasing Nanoc” steps as before)
+* [x] Redirect v4.nanoc.ws to nanoc.ws
   * [x] Remove “for beta” indicator
-  * [ ] Set up redirects from old to new URL structure
+  * [x] Set up redirects from old to new URL structure
 
 Optional:
 
