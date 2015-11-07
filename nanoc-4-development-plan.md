@@ -13,8 +13,8 @@ Required:
 * [ ] Release Nanoc 4 (same “Releasing Nanoc” steps as before)
 * [ ] Release updated plugins that depend on Nanoc 4 rather than 3
   * [x] `nanoc-asciidoctor`
-  * [ ] `nanoc-external`
-  * [ ] `nanoc-git`
+  * [x] `nanoc-external`
+  * [ ] `nanoc-git` — need to get hold of nanoc-git permissions first
   * [x] `nanoc-lftp`
   * [ ] `nanoc-typohero`
   * [ ] `nanoc-erector`
