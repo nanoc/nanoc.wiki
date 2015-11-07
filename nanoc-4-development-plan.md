@@ -15,7 +15,7 @@ Required:
   * [x] `nanoc-asciidoctor`
   * [ ] `nanoc-external`
   * [ ] `nanoc-git`
-  * [ ] `nanoc-lftp`
+  * [x] `nanoc-lftp`
   * [ ] `nanoc-typohero`
   * [ ] `nanoc-erector`
 
