@@ -4,7 +4,26 @@ This gives a rough overview of the nanoc pre-releases leading up to nanoc 4.0.
 
 For context around the work for nanoc 4, see [this thread](https://groups.google.com/forum/#!topic/nanoc/H0qS6mis6kw).
 
-## 4.0.0 beta
+## 4.0.0 final
+
+Required:
+
+* [ ] Redirect v4.nanoc.ws to nanoc.ws
+* [ ] Release Nanoc 4 (same “Releasing Nanoc” steps as before)
+* [ ] Release updated plugins that depend on Nanoc 4 rather than 3
+  * [ ] `nanoc-asciidoctor`
+  * [ ] `nanoc-external`
+  * [ ] `nanoc-git`
+  * [ ] `nanoc-lftp`
+  * [ ] `nanoc-typohero`
+  * [ ] `nanoc-erector`
+
+Optional:
+
+* [ ] Create v3.nanoc.ws
+* [ ] Add outdatedness warning to v3.nanoc.ws
+
+## 4.0.0 beta and beyond
 
 Fix bugs!
 
