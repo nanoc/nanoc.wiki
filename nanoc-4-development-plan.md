@@ -16,7 +16,7 @@ Required:
   * [x] `nanoc-external`
   * [ ] `nanoc-git` — need to get hold of nanoc-git permissions first
   * [x] `nanoc-lftp`
-  * [ ] `nanoc-typohero`
+  * [x] `nanoc-typohero`
   * [ ] `nanoc-erector`
 
 Optional:
