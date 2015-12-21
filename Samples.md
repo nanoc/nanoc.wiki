@@ -14,7 +14,7 @@ The [source](http://projects.stoneship.org/hg/shared/sites-moul/) for the [Myst 
 
 ### nanoc
 
-The [source](http://nanoc.stoneship.org/hg/site/) for the entire [nanoc web site](http://nanoc.stoneship.org/) is available from the Mercurial repository.
+The [source](https://github.com/nanoc/nanoc.ws) for the entire [nanoc web site](http://nanoc.ws/) is available from the GitHub repository.
 
 ### Stoneship
 
