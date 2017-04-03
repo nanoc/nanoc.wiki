@@ -9,7 +9,7 @@ The nanoc helpers provide for tags and an atom feed. It might be useful to integ
 	else
 	  a[:tags].each do |tag|             
 	    xml.category(
-	      :scheme => @site.config[:base_url] +  '/tag/',
+	      :scheme => @config[:base_url] +  '/tag/',
 	      :term => tag.to_sym,
 	      :label => tag.to_sym)
 	  end
