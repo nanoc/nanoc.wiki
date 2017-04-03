@@ -22,10 +22,10 @@ If you want to publish your Atom feed using PubSubHubbub, you can add a link to 
         
 
 	# Include pusubhubbub link if available
-	if @site.config[:pubsubhubbub].nil? or @site.config[:pubsubhubbub].empty?
+	if @config[:pubsubhubbub].nil? or @config[:pubsubhubbub].empty?
 	  # Do nothing
 	else
-	  @site.config[:pubsubhubbub].each do |hub|             
+	  @config[:pubsubhubbub].each do |hub|             
 	    xml.link(:rel => 'hub', :href => hub)
 	  end
 	end
