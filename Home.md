@@ -1,4 +1,6 @@
-Welcome to the nanoc wiki! You're encouraged to contribute—simply start writing! Feel free to add anything you want to this wiki, as long as it is relevant to nanoc.
+Welcome to the Nanoc wiki! This wiki is an extension to the [Nanoc web site](https://nanoc.ws/).
+
+You're encouraged to contribute—simply start writing!
 
 * [[Showcase]] - a list of sites built with nanoc
 * [[Samples]] - open-source nanoc sites that can act as a source of inspiration
